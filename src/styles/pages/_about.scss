@@ -1,0 +1,50 @@
+@use '../tokens' as *;
+
+// ─── About Page ─────────────────────────────────────────────────
+
+.about {
+  text-align: center;
+  padding: $space-8 0;
+  max-width: 36rem;
+  margin: 0 auto;
+}
+
+.about__logo {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 64px;
+  height: 64px;
+  background: var(--color-accent);
+  color: #fff;
+  font-family: $font-mono;
+  font-size: $text-2xl;
+  font-weight: 700;
+  border-radius: $radius-lg;
+  margin-bottom: $space-5;
+}
+
+.about h1 {
+  font-family: $font-headline;
+  font-size: $text-3xl;
+  font-weight: 700;
+  margin: 0 0 $space-5;
+}
+
+.about p {
+  font-size: $text-lg;
+  line-height: 1.75;
+  color: var(--color-text-2);
+  margin: 0 0 $space-5;
+  text-align: left;
+}
+
+.about a {
+  color: var(--color-accent);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+
+  &:hover {
+    color: var(--color-accent-hover);
+  }
+}

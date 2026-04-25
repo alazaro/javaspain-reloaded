@@ -1,0 +1,40 @@
+---
+interface Comment {
+  author: string;
+  date: string;
+  body: string;
+  thread: string;
+}
+
+interface Props {
+  comments: Comment[];
+  slug: string;
+}
+
+const { comments, slug } = Astro.props;
+
+function getDepth(thread: string): number {
+  // Thread format: "01/", "02/", "02.00/", "02.00.00/"
+  const parts = thread.split('/').filter(Boolean);
+  return parts.length > 1 ? parts.length - 1 : 0;
+}
+---
+
+{comments.length > 0 && (
+  <section class="comments-section">
+    <h3>Comentarios ({comments.length})</h3>
+    <div class="comments-list">
+      {comments.map((c) => (
+        <div class:list={['comment', { reply: getDepth(c.thread) > 0 }]} style={`margin-left: ${getDepth(c.thread) * 2}rem`}>
+          <div class="comment-header">
+            <strong class="comment-author">{c.author}</strong>
+            <span class="comment-date">{c.date}</span>
+          </div>
+          <div class="comment-body" set:html={c.body} />
+        </div>
+      ))}
+    </div>
+  </section>
+)}
+
+<div id="giscus-container" data-slug={slug}></div>

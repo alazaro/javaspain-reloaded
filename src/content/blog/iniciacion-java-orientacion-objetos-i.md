@@ -1,0 +1,14 @@
+---
+title: "Iniciación a Java: Orientación a Objetos (I)"
+date: 2008-08-27
+updated: 2008-10-31
+tags: ["programación orientada a objetos", "POO", "Java", "introducción"]
+author: "Álvaro Lázaro"
+nid: 5
+slug: "iniciacion-java-orientacion-objetos-i"
+commentCount: 0
+---
+
+<p>La <a href="http://es.wikipedia.org/wiki/Programaci%C3%B3n_orientada_a_objetos">programación orientada a objetos</a> es actualmente uno de los <a href="http://es.wikipedia.org/wiki/Paradigma_de_programaci%C3%B3n">paradigmas</a> más utilizados actualmente, en gran medida por su semejanza con el mundo real: el mundo está formado por objetos. Un objeto tiene determinadas características y algunos pueden realizar acciones.</p>
+
+<h3>Conceptos de Objeto y Clase</h3> <p>En la progrmación orientada a objetos (POO en adelante), se llama <b>objeto</b> a cualquier entidad que se puede representar en un programa, ya sea un objeto real o un concepto.</p><p>Una <strong>clase</strong> es un modelo a partir del cual se puede construir un objeto mediante un método llamado constructor. El objeto sería una instancia de la clase, con un identificador y un estado independientes.</p><p>Las características de cada clase se llaman <b>atributos</b>. La clase persona podría tener numerosos atributos: edad, sexo, altura, peso, etc. Las acciones que la clase puede realizar se llaman <b>métodos</b>. la clase persona consta de varios métodos, como por ejemplo andar, comer, dormir, etc.</p><h3>Herencia y reutilización de código</h3> <p>Por otra parte, la POO tiene una gran ventaja: la <a href="http://es.wikipedia.org/wiki/Reutilizaci%C3%B3n_de_c%C3%B3digo">reutilización de código</a>, la cual se hace efectiva mediante la <a href="http://es.wikipedia.org/wiki/Herencia_(programaci%C3%B3n_orientada_a_objetos)" http:="" es.wikipedia.org="" wiki="">herencia</a>. En POO, y en particular en Java, todos las clases heredan de la clase Object, por lo que se establece una jerarquía de objetos, en el que cada clase de Java puede heredar de <b>UNA</b> sóla clase. Por ejemplo, la clase hombre heredaría de la clase persona, y persona heredaría de la clase mamífero, y así sucesivamente. Una clase que hereda de otra mantiene los atributos y los métodos de la clase padre (o madre, que con esto de la paridad... :P), pudiendo añadir a su vez sus propios atributos y métodos propios.</p><p>Vemos que gracias a la herencia no sería necesario volver a escribir otra vez métodos repetidos en clases hijas y hermanas (como pueden ser hombre y mujer, ambos hijos de persona).</p><p>Próximamente una segunda entrega sobre la POO, dado que es un tema sobre el que se pueden escribir cientos de tésis.</p>

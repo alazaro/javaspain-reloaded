@@ -1,0 +1,80 @@
+---
+import BaseHead from '../components/BaseHead.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import FormattedDate from '../components/FormattedDate.astro';
+import CommentSection from '../components/CommentSection.astro';
+import GiscusComments from '../components/GiscusComments.tsx';
+import commentsData from '../data/comments.json';
+
+interface Props {
+  title: string;
+  date: Date;
+  updated?: Date;
+  tags?: string[];
+  author: string;
+  slug: string;
+  commentCount: number;
+  section: 'blog' | 'forum';
+}
+
+const { title, date, updated, tags = [], author, slug, commentCount, section } = Astro.props;
+const comments = (commentsData as Record<string, any[]>)[slug] || [];
+const sectionLabel = section === 'forum' ? 'Foro' : 'Blog';
+const sectionPath = section === 'forum' ? '/foro/' : '/';
+---
+
+<!doctype html>
+<html lang="es">
+  <head>
+    <BaseHead title={`${title} | Java-Spain.com`} />
+  </head>
+  <body>
+    <Header />
+    <main class="post-main">
+      <article>
+        <div class="post-header">
+          <nav class="post-breadcrumb" aria-label="Breadcrumb">
+            <a href="/">Inicio</a>
+            <span class="post-breadcrumb__sep">/</span>
+            <a href={sectionPath}>{sectionLabel}</a>
+            <span class="post-breadcrumb__sep">/</span>
+            <span class="post-breadcrumb__current">{title}</span>
+          </nav>
+
+          <div class="post-header__meta">
+            <FormattedDate date={date} />
+            {updated && (
+              <span class="updated">(actualizado <FormattedDate date={updated} />)</span>
+            )}
+            <span>por {author}</span>
+          </div>
+
+          <h1>{title}</h1>
+
+          {tags.length > 0 && (
+            <div class="post-header__tags tags-inline">
+              {tags.map(tag => (
+                <a href={`/tags/${tag}`} class="tag">{tag}</a>
+              ))}
+            </div>
+          )}
+
+          <hr class="post-header__divider" />
+        </div>
+
+        <div class="post-content">
+          <slot />
+        </div>
+      </article>
+
+      <CommentSection comments={comments} slug={slug} />
+
+      <div class="giscus-wrapper">
+        <h3>Deja un comentario</h3>
+        <GiscusComments client:load slug={slug} />
+      </div>
+    </main>
+    <Footer />
+  </body>
+</html>

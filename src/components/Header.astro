@@ -1,0 +1,91 @@
+---
+import { SITE_TITLE } from '../consts';
+
+const currentPath = Astro.url.pathname;
+---
+
+<header class="site-header">
+  <div class="header-inner">
+    <a href="/" class="logo">
+      <span class="logo-icon">{"{}"}</span>
+      <span class="logo-text">java<span class="logo-accent">spain</span></span>
+    </a>
+
+    <div class="nav-links" id="nav-links">
+      <a href="/" class:list={[{ active: currentPath === '/' }]}>Blog</a>
+      <a href="/foro/" class:list={[{ active: currentPath.startsWith('/foro') }]}>Foro</a>
+      <a href="/tags/" class:list={[{ active: currentPath.startsWith('/tags') }]}>Etiquetas</a>
+      <a href="/about" class:list={[{ active: currentPath === '/about' }]}>Sobre</a>
+    </div>
+
+    <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">
+      <svg class="icon-sun" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="12" cy="12" r="5" />
+        <line x1="12" y1="1" x2="12" y2="3" />
+        <line x1="12" y1="21" x2="12" y2="23" />
+        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
+        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+        <line x1="1" y1="12" x2="3" y2="12" />
+        <line x1="21" y1="12" x2="23" y2="12" />
+        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
+        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+      </svg>
+      <svg class="icon-moon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+      </svg>
+    </button>
+
+    <button class="mobile-toggle" id="mobile-toggle" aria-label="Menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </div>
+</header>
+
+<script>
+  // Theme toggle
+  const toggle = document.getElementById('theme-toggle');
+  toggle?.addEventListener('click', () => {
+    const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+    document.documentElement.setAttribute('data-theme', isDark ? 'light' : 'dark');
+    localStorage.setItem('theme', isDark ? 'light' : 'dark');
+  });
+
+  // Show/hide correct icon
+  function updateIcons() {
+    const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+    const sun = toggle?.querySelector('.icon-sun') as SVGSVGElement;
+    const moon = toggle?.querySelector('.icon-moon') as SVGSVGElement;
+    if (sun && moon) {
+      sun.style.display = isDark ? 'none' : 'block';
+      moon.style.display = isDark ? 'block' : 'none';
+    }
+  }
+  updateIcons();
+
+  // Observe data-theme changes
+  const observer = new MutationObserver(updateIcons);
+  observer.observe(document.documentElement, {
+    attributes: true,
+    attributeFilter: ['data-theme'],
+  });
+
+  // Mobile menu toggle
+  document.getElementById('mobile-toggle')?.addEventListener('click', () => {
+    document.getElementById('nav-links')?.classList.toggle('open');
+  });
+</script>
+
+<style>
+  /* Hide moon by default (light mode), show sun */
+  .icon-moon {
+    display: none;
+  }
+  [data-theme='dark'] .icon-moon {
+    display: block;
+  }
+  [data-theme='dark'] .icon-sun {
+    display: none;
+  }
+</style>

@@ -1,0 +1,33 @@
+// ─── Java-Spain.com: Global Stylesheet ──────────────────────────
+// Imports Tailwind CSS v4 and all custom SCSS modules.
+// Uses @import for all includes (Tailwind's @import prevents @use).
+
+// Tailwind v4 — must come first
+@import 'tailwindcss';
+
+// Tailwind v4 theme extension
+@theme {
+  --font-headline: 'Playfair Display', 'Georgia', serif;
+  --font-body: 'Inter', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', 'Fira Code', monospace;
+}
+
+// Base layer
+@import 'base/theme';
+@import 'base/reset';
+@import 'base/animations';
+
+// Components
+@import 'components/header';
+@import 'components/footer';
+@import 'components/post-card';
+@import 'components/tags';
+@import 'components/comments';
+
+// Layouts
+@import 'layouts/base';
+@import 'layouts/post';
+
+// Pages
+@import 'pages/home';
+@import 'pages/about';

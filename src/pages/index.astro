@@ -1,0 +1,115 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PostCard from '../components/PostCard.astro';
+import { getCollection } from 'astro:content';
+import { SITE_TITLE, SITE_DESCRIPTION } from '../consts';
+
+const posts = (await getCollection('blog'))
+  .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
+
+const totalPosts = posts.length;
+
+// Collect tags for sidebar
+const tagMap = new Map<string, number>();
+for (const post of posts) {
+  for (const tag of post.data.tags) {
+    tagMap.set(tag, (tagMap.get(tag) || 0) + 1);
+  }
+}
+const popularTags = [...tagMap.entries()]
+  .sort((a, b) => b[1] - a[1])
+  .slice(0, 10);
+
+const earliestYear = posts.length > 0
+  ? new Date(Math.min(...posts.map(p => p.data.date.valueOf()))).getFullYear()
+  : 2008;
+---
+
+<BaseLayout title={SITE_TITLE} description={SITE_DESCRIPTION}>
+  <div class="home-layout">
+    <div class="home-content">
+      <!-- Hero -->
+      <section class="hero">
+        <div class="hero__eyebrow">
+          <span class="hero__badge">Est. {earliestYear}</span>
+          <span class="hero__sep"></span>
+          <span>Blog en español sobre programación Java</span>
+        </div>
+        <h1 class="hero__title">
+          Aprende Java<br />
+          <span class="hero__accent">en español.</span>
+        </h1>
+        <p class="hero__desc">
+          Tutoriales, guías paso a paso y recursos para desarrolladores Java.
+          Desde los fundamentos hasta temas avanzados.
+        </p>
+        <div class="hero__stats">
+          <div>
+            <span class="stat__num">{totalPosts}</span>
+            <span class="stat__label">publicaciones</span>
+          </div>
+          <div>
+            <span class="stat__num">{earliestYear}</span>
+            <span class="stat__label">desde</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Featured posts (top 2) -->
+      {posts.length >= 2 && (
+        <>
+          <div class="section-header">Destacados</div>
+          <div class="featured-grid">
+            {posts.slice(0, 2).map(post => (
+              <PostCard
+                title={post.data.title}
+                date={post.data.date}
+                updated={post.data.updated}
+                tags={post.data.tags}
+                author={post.data.author}
+                commentCount={post.data.commentCount}
+                href={`/blog/${post.data.slug}`}
+                featured
+              />
+            ))}
+          </div>
+        </>
+      )}
+
+      <!-- All posts -->
+      <div class="section-header">Todas las publicaciones</div>
+      <section class="post-list">
+        {posts.map(post => (
+          <PostCard
+            title={post.data.title}
+            date={post.data.date}
+            updated={post.data.updated}
+            tags={post.data.tags}
+            author={post.data.author}
+            commentCount={post.data.commentCount}
+            href={`/blog/${post.data.slug}`}
+          />
+        ))}
+      </section>
+    </div>
+
+    <!-- Sidebar -->
+    <aside class="home-sidebar">
+      <h4>Etiquetas populares</h4>
+      <div class="sidebar-tags">
+        {popularTags.map(([tag]) => (
+          <a href={`/tags/${tag}`} class="tag">{tag}</a>
+        ))}
+      </div>
+
+      <a href="/rss.xml" class="sidebar-rss">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M4 11a9 9 0 0 1 9 9" />
+          <path d="M4 4a16 16 0 0 1 16 16" />
+          <circle cx="5" cy="19" r="1" />
+        </svg>
+        RSS Feed
+      </a>
+    </aside>
+  </div>
+</BaseLayout>

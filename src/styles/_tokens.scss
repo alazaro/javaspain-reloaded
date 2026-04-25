@@ -1,0 +1,80 @@
+// ─── Design Tokens ───────────────────────────────────────────────
+// "Editorial Noir with Ember Accents"
+// Warm paper + ember orange palette for a Java programming blog
+
+// Typography
+$font-headline: 'Playfair Display', 'Georgia', serif;
+$font-body: 'Inter', system-ui, -apple-system, sans-serif;
+$font-mono: 'JetBrains Mono', 'Fira Code', monospace;
+
+// Type scale (major third ratio)
+$text-xs: 0.75rem;
+$text-sm: 0.875rem;
+$text-base: 1.0625rem;
+$text-lg: 1.1875rem;
+$text-xl: 1.375rem;
+$text-2xl: 1.75rem;
+$text-3xl: 2.25rem;
+$text-4xl: 3rem;
+$text-5xl: 3.75rem;
+
+// Spacing (4px base unit)
+$space-1: 0.25rem;
+$space-2: 0.5rem;
+$space-3: 0.75rem;
+$space-4: 1rem;
+$space-5: 1.5rem;
+$space-6: 2rem;
+$space-8: 3rem;
+$space-10: 4rem;
+$space-12: 6rem;
+
+// Layout
+$max-width-site: 72rem;
+$max-width-content: 42rem;
+$max-width-nav: 52rem;
+
+// Border radius
+$radius-sm: 4px;
+$radius-md: 6px;
+$radius-lg: 8px;
+$radius-full: 9999px;
+
+// Transitions
+$transition-fast: 0.15s ease;
+$transition-base: 0.2s ease;
+$transition-slow: 0.3s ease;
+
+// ─── Light Mode Colors (default) ────────────────────────────────
+$light-bg: #FAFAF8;
+$light-surface: #FFFFFF;
+$light-surface-2: #F3F2EF;
+$light-border: #E8E6E1;
+$light-border-2: #D4D1CB;
+$light-text: #1A1A1A;
+$light-text-2: #4A4A48;
+$light-text-3: #8A8A85;
+$light-accent: #C2410C;
+$light-accent-hover: #9A3412;
+$light-accent-subtle: #FED7AA;
+$light-tag-bg: #F5F0EB;
+$light-tag-text: #78716C;
+$light-code-bg: #1E1E1E;
+$light-code-text: #D4D4D4;
+
+// ─── Dark Mode Colors ───────────────────────────────────────────
+$dark-bg: #111110;
+$dark-surface: #1C1C1A;
+$dark-surface-2: #262624;
+$dark-border: #2E2E2B;
+$dark-border-2: #3A3A36;
+$dark-text: #EDEDEB;
+$dark-text-2: #B5B5B0;
+$dark-text-3: #767670;
+$dark-accent: #F97316;
+$dark-accent-hover: #FB923C;
+$dark-accent-subtle: #431407;
+$dark-tag-bg: #292524;
+$dark-tag-text: #D6D3D1;
+$dark-code-bg: #0D0D0C;
+$dark-code-text: #D4D4D4;

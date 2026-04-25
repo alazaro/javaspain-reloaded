@@ -1,0 +1,1304 @@
+{
+  "tutorial-jigloo-segunda-parte-como-anadir-eventos-y-acciones-swing": [
+    {
+      "author": "Tomas",
+      "date": "2009-05-05",
+      "body": "Soy nuevo en esto de java swing y jigloo. Como puedo hacer para agregar un grupo de radio button? Gracias y perdon por mi pregunta que seguramente es muy basica!!",
+      "thread": "01/"
+    },
+    {
+      "author": "admin",
+      "date": "2010-08-11",
+      "body": "<p>\r\n\tDebes de tener algún error, porque en la documentación de Java pone explícitamente que sólo un elemento de los que contenga el ButtonGroup podrá estar seleccionado a la vez.</p>\r\n<p>\r\n\tPuedes verlo en este enlace</p>\r\n<p>\r\n\t&iquest;Has utilizado el método add?</p>\r\n<code lang=\"java\">JRadioButton rb = new JRadioButton(\"radio1\");\r\nJRadioButton rb2 = new JRadioButton(\"radio2\");\r\n\r\nButtonGroup bg = new ButtonGroup();\r\nbg.add(rb);\r\nbg.add(rb2);</code>",
+      "thread": "02.00.00/"
+    },
+    {
+      "author": "Lorena",
+      "date": "2010-08-11",
+      "body": "Buenas noches, \r\nhe intentado con el ButtonGroup pero igual me deja seleccionar mas de un elemento a la vez y lo que quiero es que solo se pueda seleccionar uno. Les agradezco la ayuda.",
+      "thread": "02.00/"
+    },
+    {
+      "author": "admin",
+      "date": "2009-05-06",
+      "body": "Lo primero es agregar un ButtonGroup, y entonces ya puedes añadir cada JRadioButton. Si necesitas más ayuda no dudes en contestar. Incluso puedes crear un tema en el foro!\r\n\r\nUn saludo al primer comentarista del blog!!",
+      "thread": "02/"
+    },
+    {
+      "author": "admin",
+      "date": "2009-05-07",
+      "body": "Me alegro de que te haya parecido útil.\r\n\r\nOs recuerdo que podéis dejar vuestras dudas y se intentarán resolver cuanto antes.\r\n\r\nUn saludo!",
+      "thread": "03.00/"
+    },
+    {
+      "author": "Fernando Livia",
+      "date": "2009-05-07",
+      "body": "Muy bueno el tutorial, me ha permitido comprender los conceptos principales de Swing. Espero sigas publicando otros y muchas gracias por compartir tu conocimiento. Voy a participar en el foro más seguido.\r\n\r\nSaludos desde Perú.",
+      "thread": "03/"
+    },
+    {
+      "author": "Sergio",
+      "date": "2009-08-05",
+      "body": "Me auto respondo, menuda tontería que era, pero lo he descubierto de pura chiripa.\r\nPara abrirlo con el editor gráfico, seleccionas la clase, y en vez de abrirlo con el tipico doble click haces boton derecho -> open with -> Form Editor (en vez de Java Editor)",
+      "thread": "04.00.00.00/"
+    },
+    {
+      "author": "Sergio",
+      "date": "2009-08-04",
+      "body": "Gracias por el código, una vez visto me ha quedado bastante más claro.\r\nAprovecho para hacer una pregunta, bastante tonta dicho sea de paso.\r\n¿Como se abre la perspectiva del editor gráfico?\r\nEs decir, cuando creo la clase se ve con  el editor (mitad pantalla código mitad pantalla editor gráfico), pero si la cierra y la vuelvo a abrir se ve con la perspectiva de java normal.\r\n¿Como haría para volver a verla? Mirando por los menus, opciones y demás consigo que a la derecha (donde el outline y demás) me aparezca el GUI Properties pero soy incapaz de encontrar una opción para darle que sea Open perspective como GUI/jigloo o similares. Lo más parecido que he visto que valga para ello esta en \"Window-> customize perspective\".\r\n\r\nUn saludo.",
+      "thread": "04.00.00/"
+    },
+    {
+      "author": "admin",
+      "date": "2009-08-04",
+      "body": "Hola Sergio, ya he añadido el enlace al código fuente. Lo encontrarás al final de la entrada.\r\nUn saludo.",
+      "thread": "04.00/"
+    },
+    {
+      "author": "Sergio",
+      "date": "2009-08-01",
+      "body": "Saludos.\r\n¿Seria mucho pedir preguntar si puedes colgar la clase (o clases) tal como quedarían luego de seguir los pasos del tutorial?\r\nTengo alguna duda, y poder mirar el código me ayudaría.\r\n\r\nUn saludo.",
+      "thread": "04/"
+    },
+    {
+      "author": "admin",
+      "date": "2010-03-07",
+      "body": "Fíjate en el post:\r\n\r\nLee detenidamente los pasos a seguir al asignar la acción al botón OK, y luego al hacer lo mismo con el itemAcercaDe. Debes añadir una AbstractAction y luego añadir el código que quieres que ejecute el item.\r\n\r\nSi tienes más dudas pregunta y te lo explico más en profundidad.\r\n\r\nUn saludo.",
+      "thread": "05.00/"
+    },
+    {
+      "author": "Anónimo",
+      "date": "2010-03-06",
+      "body": "Como puedo añadir un evento a un subitem de un menu, por ejemplo si tengo un menu Clientes y un submenu Altas ¿como añado una acción en Altas?\r\nGracias por toda vuestra ayuda",
+      "thread": "05/"
+    },
+    {
+      "author": "Anónimo",
+      "date": "2010-05-16",
+      "body": "instale jigloo y si sale la ventana en eclipse pero cuando quiero agregar al gun componente no se quedan en frame no se puede arrastrar ningun componente... saben por que y cuando creo nuevos proyectos no me aparece la clase swing...ayuda please..",
+      "thread": "06/"
+    },
+    {
+      "author": "nena",
+      "date": "2010-09-21",
+      "body": "Muy buen tutorial!! Felicidades!!",
+      "thread": "07/"
+    },
+    {
+      "author": "Nicker",
+      "date": "2011-12-11",
+      "body": "Si tengo una ventana con un boton y un label \r\ny quiero que cuando presione el boton salga un texto dentro del label por ejemplo \"Hola Mundo\"\r\n\r\nen otros plugin al acerle doble click al boton \r\nme saldria un codigo para rellenar las accione que quiero que se realizen \r\n\r\nhay alguna manera de acer esto con el Jigloo\r\n\r\nsoy novato en esto .. espero ayuda de alguien",
+      "thread": "08/"
+    }
+  ],
+  "Wifi-Reminder": [
+    {
+      "author": "admin",
+      "date": "2011-03-28",
+      "body": "<p>Puedes mirar si encuentras algo en este foro:</p>",
+      "thread": "01.00/"
+    },
+    {
+      "author": "Ciberopinador",
+      "date": "2011-03-28",
+      "body": "Existe esta aplicación para móviles smartphone de Nokia tipo C6-01? o sólo son para Android? EN OVI Store no la encuentro. Pueden ayudarme?\r\n\r\nGracias",
+      "thread": "01/"
+    },
+    {
+      "author": "chavo",
+      "date": "2011-04-10",
+      "body": "Gracias por el programa, super útil. Y enhorabuena por la web que es muy interesante :)",
+      "thread": "02/"
+    },
+    {
+      "author": "Luis",
+      "date": "2011-04-14",
+      "body": "Gracias por el programa, echa muy buena pinta, le daré una probada.\r\n\r\nSaludos",
+      "thread": "03/"
+    },
+    {
+      "author": "Álvaro Lázaro",
+      "date": "2011-04-29",
+      "body": "<p>\r\n\t<strike>Yo creo que funciona perfectamente. &iquest;Cuál es el problema?</strike></p>\r\n<p>\r\n\tCierto, en ocasiones no está disponible. Subo un enlace alternativo:&nbsp;</p>",
+      "thread": "04.00/"
+    },
+    {
+      "author": "Frananonimo",
+      "date": "2011-04-29",
+      "body": "Hola, pero el enlace del Mega.. NO FUNCIONA. Mira a ver si me lo puedes pasar al correo. Gracias.",
+      "thread": "04/"
+    },
+    {
+      "author": "carlos",
+      "date": "2012-01-14",
+      "body": "Me gusta este programa me han hablado muy bien",
+      "thread": "05/"
+    },
+    {
+      "author": "carlos",
+      "date": "2012-01-14",
+      "body": "Mola",
+      "thread": "06/"
+    },
+    {
+      "author": "kR4N3O",
+      "date": "2013-01-25",
+      "body": "Muchas gracias lo e bajado mañana lo probare mi hija lo tenia en su antiguo movil y la verdad que iva de maravilla.",
+      "thread": "07/"
+    },
+    {
+      "author": "Amynio10",
+      "date": "2013-11-13",
+      "body": "Great! I was pretty happy to know that WiFi Reminder will now be helping to recover the password for the WiFi Network. I think it is a great feature which is going to be very helpful for those who forget their password more often, like me. Thanks a lot.",
+      "thread": "08/"
+    }
+  ],
+  "javafx-sdk-eclipse": [
+    {
+      "author": "admin",
+      "date": "2009-05-15",
+      "body": "<p>En un post anterior, se explica cómo instalar la JVM y además a configurar las variables de entorno. Si aun así no lo consigues, deja un comentario en esa entrada, por si alguien tiene la misma duda que esté más a mano.</p>\r\n<p>Un saludo.</p>",
+      "thread": "01.00/"
+    },
+    {
+      "author": "Anónimo",
+      "date": "2009-05-15",
+      "body": "tengo problemas con las varialbes de entorno, yo tambien soy usuario de mac, si me puedes ayudar, gracias",
+      "thread": "01/"
+    },
+    {
+      "author": "penque",
+      "date": "2009-07-01",
+      "body": "No lo pude instalar me estoy rompiendo la cabeza y no encaro :@\r\nhice lo q decis ahi pero me dice :JavaFX Feature (1.0.1) requires plug-in \"org.apache.ant (1.7.0)\", or later version.\r\ny no se como instalarlo me estoy volviendo loco intentando instalar eso lo baje ya y lo he paseado por todas las carpetas q pude tmb me meti en los menus del eclipse a ver si me dejaba incluirlo de alguna manera pero no puedo :(\r\nPor favor si sabes como resolverlo t agradeceria en el alma q me lo contaras, te dejo mi mail.\r\n\r\nSAludos y muchas gracias",
+      "thread": "02/"
+    },
+    {
+      "author": "admin",
+      "date": "2009-07-01",
+      "body": "@penque\r\nHas intentado actualizar Eclipse a la nueva versión 3.5? Si no lo has intentado, añade <code></code> a la lista de sitios en la herramienta de actualizaciones.\r\n\r\nSi aún así no lo consigues, deja otro comentario.",
+      "thread": "03/"
+    }
+  ],
+  "jigloo-un-editor-interfaces-swing-para-eclipse": [
+    {
+      "author": "juan carlos",
+      "date": "2009-05-22",
+      "body": "Muchas gracias por el tutorial estoy empezando a probarlo, se ve muy bueno",
+      "thread": "01/"
+    },
+    {
+      "author": "Álvaro Lázaro",
+      "date": "2009-07-12",
+      "body": "<p>Parece ser que la versión 3.5 de Eclipse da algunos problemas al instalar mediante este método. Puedes probar a descargar esto y lo colocas en la carpeta <em>eclipse/dropins.</em></p>\r\n<p>Prueba con eso y nos cuentas. Un saludo!!</p>\r\n<p>Por cierto, me gustaría que empezáramos a utilizar los foros para este tipo de preguntas. Hay un subforo de Jigloo y no es necesario registrarse. Un saludo!!</p>",
+      "thread": "02.00.00.00/"
+    },
+    {
+      "author": "Anónimo",
+      "date": "2009-07-12",
+      "body": "aun así me sale un mensaje diciendo\r\n\r\nCannot complete the install because one or more required items could not be found.\r\n  Missing requirement: 1247438706718 0.0.0.1247438706718 requires 'com.cloudgarden.jigloo.feature.group [4.4.4]' but it could not be found",
+      "thread": "02.00.00/"
+    },
+    {
+      "author": "gerardontiveros",
+      "date": "2011-08-26",
+      "body": "Tienes razón, en la nueva versión ha cambiado el nombre de ese menú. Ahora hay que seleccionar Help → Install New Software\r\nUna vez que se te abre la ventana Install, tienes que escribir la ruta en el campo Work with:\r\n\r\ny pulsar en Add. Luego pulsas OK y listo.\r\n<br />_________<br />\n dosette cafe",
+      "thread": "02.00.01/"
+    },
+    {
+      "author": "admin",
+      "date": "2009-07-12",
+      "body": "<p>Tienes razón, en la nueva versión ha cambiado el nombre de ese menú. Ahora hay que seleccionar <em>Help&nbsp;&rarr; Install New Software</em></p>\r\n<p>Una vez que se te abre la ventana <em>Install</em>, tienes que escribir la ruta en el campo <em>Work with</em>:</p>\r\n<p class=\"rtecenter\"><span class=\"geshifilter\"><code class=\"geshifilter-text\"></code></span></p>\r\n<p>y pulsar en <em>Add</em>.</code></span> Luego pulsas OK y listo.</p>\r\n<p>&nbsp;</p>",
+      "thread": "02.00/"
+    },
+    {
+      "author": "Anónimo",
+      "date": "2009-07-12",
+      "body": "No encuentro la opcion Software Updates  en help, tengo la version \r\nBuild id: 20090619-0625 y no se como descargar el plug-in",
+      "thread": "02/"
+    },
+    {
+      "author": "Genial",
+      "date": "2010-02-15",
+      "body": "Gracias, Genial ,se agradece enormemente por este gran tutorial.",
+      "thread": "03/"
+    },
+    {
+      "author": "ISABELLA",
+      "date": "2011-06-29",
+      "body": "Agradezco la información, realmente lo pude bajar de esta manera.  Lo recomiendo.  Saludos",
+      "thread": "04/"
+    }
+  ],
+  "hola": [
+    {
+      "author": "admin",
+      "date": "2009-06-27",
+      "body": "Qué tal Josema? Eres el primero en escribir un post en el foro. Ya habrás visto que está muy verde, pero todos los foros están así alguna vez, ¿no?\r\n\r\nA ver si la gente se anima a preguntar y va cogiendo colorcillo.\r\n\r\nBienvenido al foro!!",
+      "thread": "01/"
+    }
+  ],
+  "object-oriented-software-construction-ebook": [
+    {
+      "author": "Bahiarca",
+      "date": "2009-09-10",
+      "body": "Hola  conseguiste la version en español ??",
+      "thread": "01/"
+    },
+    {
+      "author": "admin",
+      "date": "2009-09-11",
+      "body": "No la he encontrado en ningún sitio, sólo la versión en papel, en el enlace que está en el post.",
+      "thread": "02/"
+    },
+    {
+      "author": "JuserNt",
+      "date": "2011-06-13",
+      "body": "Gracias, no importa que este en ingles ,  lo andaba buscando",
+      "thread": "03/"
+    }
+  ],
+  "accion-un-boton": [
+    {
+      "author": "Leonards",
+      "date": "2009-09-29",
+      "body": "para las variables y el calculo tengo lo siguiente\r\n<code>\r\npackage datos;\r\n\r\npublic class variables {\r\n\tprivate double Salario, SalarioNeto, INSS, IR, TipoIR, DeduccionIR, PorIR;\r\n\tprivate String TipoDeduccion, Nombres, Apellidos;\r\n\tint idSalario;\r\n\tpublic double getSalario() {\r\n\t\treturn Salario;\r\n\t}\r\n\tpublic void setSalario(double salario) {\r\n\t\tSalario = salario;\r\n\t}\r\n\tpublic double getSalarioNeto() {\r\n\t\treturn SalarioNeto;\r\n\t}\r\n\tpublic void setSalarioNeto(double salarioNeto) {\r\n\t\tSalarioNeto = salarioNeto;\r\n\t}\r\n\tpublic double getINSS() {\r\n\t\treturn INSS;\r\n\t}\r\n\tpublic void setINSS(double inss) {\r\n\t\tINSS = inss;\r\n\t}\r\n\tpublic double getIR() {\r\n\t\treturn IR;\r\n\t}\r\n\tpublic void setIR(double ir) {\r\n\t\tIR = ir;\r\n\t}\r\n\tpublic double getTipoIR() {\r\n\t\treturn TipoIR;\r\n\t}\r\n\tpublic void setTipoIR(double tipoIR) {\r\n\t\tTipoIR = tipoIR;\r\n\t}\r\n\tpublic double getDeduccionIR() {\r\n\t\treturn DeduccionIR;\r\n\t}\r\n\tpublic void setDeduccionIR(double deduccionIR) {\r\n\t\tDeduccionIR = deduccionIR;\r\n\t}\r\n\tpublic double getPorIR() {\r\n\t\treturn PorIR;\r\n\t}\r\n\tpublic void setPorIR(double porIR) {\r\n\t\tPorIR = porIR;\r\n\t}\r\n\tpublic String getTipoDeduccion() {\r\n\t\treturn TipoDeduccion;\r\n\t}\r\n\tpublic void setTipoDeduccion(String tipoDeduccion) {\r\n\t\tTipoDeduccion = tipoDeduccion;\r\n\t}\r\n\tpublic String getNombres() {\r\n\t\treturn Nombres;\r\n\t}\r\n\tpublic void setNombres(String nombres) {\r\n\t\tNombres = nombres;\r\n\t}\r\n\tpublic String getApellidos() {\r\n\t\treturn Apellidos;\r\n\t}\r\n\tpublic void setApellidos(String apellidos) {\r\n\t\tApellidos = apellidos;\r\n\t}\r\n\tpublic int getIdSalario() {\r\n\t\treturn idSalario;\r\n\t}\r\n\tpublic void setIdSalario(int idSalario) {\r\n\t\tthis.idSalario = idSalario;\r\n\t}\r\n\t\r\n\tpublic variables(){\r\n\t\tSalario = 0.0;\r\n\t\tTipoDeduccion = \"\";\r\n\t}\r\n\t\r\n\tpublic void ingreso(double sal, String tipo){\r\n\t\tSalario = sal;\r\n\t\tTipoDeduccion = tipo;\r\n\t}\r\n\t\r\n\tpublic double calcularSalario(){\r\n\r\n\t\tINSS = Salario * this.getINSS();\r\n\t\tTipoIR= Salario * 12;\r\n\t\tDeduccionIR = TipoIR - INSS;\r\n\t\tif (DeduccionIR > 50000) {\r\n\t\t\tPorIR = DeduccionIR * this.getIR();\r\n\t\t\tIR = PorIR / 12;\r\n\t\t} else {\r\n\t\t\tIR = 0;\r\n\t\t}\r\n\r\n\t\tSalarioNeto = Salario - INSS - IR;\r\n\t\treturn SalarioNeto;\r\n\t}\r\n}\r\n</code>\r\ny para el boton de calcular tengo lo siguiente:\r\n\r\n<code>\r\n\t\t\t{\r\n\t\t\t\tbtnCalcular = new JButton();\r\n\t\t\t\tbtnCalcular.setText(\"Calcular\");\r\n\t\t\t\tbtnCalcular.setFont(new java.awt.Font(\"AlArabiya\",1,12));\r\n\t\t\t\tbtnCalcular.addActionListener(new ActionListener(){\r\n\r\n\t\t\t\t\t@Override\r\n\t\t\t\t\tpublic void actionPerformed(ActionEvent arg0) {\r\n\t\t\t\t\t\tvariables v = new variables();\r\n\t\t\t\t\t\tv.setSalario(Double.parseDouble(txtfieldSalario.getText()));\r\n\t\t\t\t\t\t\r\n\t\t\t\t\t\tif(cboxINSS.isSelected()) v.setINSS(0.0625);\r\n\t\t\t\t\t\tif(cboxIR.isSelected()) v.setIR(0.1);\r\n\t\t\t\t\t\t\r\n\t\t\t\t\t\t\r\n\t\t\t\t\t\t\r\n\t\t\t\t\t\ttxtfieldSalarioNeto.setText(Double.toString(v.calcularSalario()));\r\n\t\t\t\t\t}});\r\n\t\t\t}\r\n</code>\r\n\r\npero tengo un gran problema porque me calcula bien cuando doy un check para marcar la deduccion del seguro, que hace lo siguiente:\r\n\r\nINSS = Salario * this.getINSS(); esto corresponde al 6.25%\r\n\r\npero cuando marco la deduccion de impuesto sobre la renta IR, deberia hacer lo siguiente:\r\n<code>\r\n               TipoIR= Salario * 12;\r\n\t\tDeduccionIR = TipoIR - INSS;\r\n\t\tif (DeduccionIR > 50000) {\r\n\t\t\tPorIR = DeduccionIR * this.getIR();\r\n\t\t\tIR = PorIR / 12;\r\n\t\t} else {\r\n\t\t\tIR = 0;\r\n\t\t}\r\n\r\n\t\tSalarioNeto = Salario - INSS - IR;\r\n</code>\r\n\r\npero no hace eso, sino que hace el mismo calculo para el INSS  con la diferencia que cambia el valor porcentual que es 0.1=10%\r\n\r\nel calculo de IR trata PRIMERO de multiplicar el salario bruto por 12(meses) = TIPOIR;   SEGUNDO, luego a este valor restarle el valor del INSS = DeduccionIR;   si el resultado de esta resta es mayor a 50000, TERCERO se le aplica el calculo de IR que es multiplicar el valor de DeduccionIR por 0.1= PorIR  que corresponde a 10% de IR y por ultimo tomar el valor de PorIR y dividirlo entre 12(meses) que el resultado seria el valor real de la deduccion de IR y una vez obtenido el IR se toma el salario bruto y se le resta el INSS y IR que es igual al Salario Neto.\r\n\r\ncreo que en la estructura del calculo debo de tener algun error, pero la idea para el calculo es la explicacion es la antes mencionada.\r\n\r\nGracias por responder y Saludos a todos!\r\n\r\nLeonards.",
+      "thread": "01.00/"
+    },
+    {
+      "author": "admin",
+      "date": "2009-09-28",
+      "body": "¿Te importaría adjuntar algo de código? Así te podremos ayudar más fácilmente. Recuerda ponerlo entre las etiquetas <blockcode><code></code></blockcode> o <code><blockcode></blockcode></code>",
+      "thread": "01/"
+    }
+  ],
+  "tutorial-jigloo-como-crear-una-interfaz-con-java-y-swing": [
+    {
+      "author": "Anónimo",
+      "date": "2009-10-11",
+      "body": "ok",
+      "thread": "01/"
+    },
+    {
+      "author": "Muy bueno",
+      "date": "2010-02-25",
+      "body": "Gracias, me parece genial vuestros aportes",
+      "thread": "02/"
+    },
+    {
+      "author": "Santander de quilichao",
+      "date": "2011-08-30",
+      "body": "Muy bien Explicado este tutorial, seria interesante que puedas hacer un video tutorial. Gracias.",
+      "thread": "03/"
+    }
+  ],
+  "manejo-cadenas-java-metodos-split-indexof-substring-y-trim": [
+    {
+      "author": "Reynaldo",
+      "date": "2009-11-18",
+      "body": "Para separar tal cual lo hace el SPLIT, puedes utilizar StringTokenizer",
+      "thread": "04/"
+    },
+    {
+      "author": "admin",
+      "date": "2009-11-25",
+      "body": "@Anónimo:\r\n\r\nComo dije en el post, el ejemplo del trim os lo dejo de \"deberes\", pero si hay suficiente gente que lo solicite, pues terminaré por haceros caso ;).\r\n\r\nUn saludo!",
+      "thread": "05.00/"
+    },
+    {
+      "author": "Anónimo",
+      "date": "2009-11-25",
+      "body": "Hola\r\ngracias por este articulo, es muy util y facil de entender, solo que cuando le llego el turno a trim os olvidasteis de poner un ejemplo que habria venido perfecto (como los anteriores), para acabar de entender el funcionamiento.\r\ngracias",
+      "thread": "05/"
+    },
+    {
+      "author": "J_REX",
+      "date": "2010-02-09",
+      "body": "Este portal me pare muy util, ya que gente como yo que solo busca la funcion su uso y un ejemplo mas nada, ningun otro invento me parece que va al grano. \r\nsi alguienrequiere algo extra que pregunte.\r\nSoy programador de donet, pero el mounstruo java terminó por alcansarme, por lo que muchas funciones de cadenas (en donet) lastimosamente no las veo aqui auqnue son muy útiles. espero que si falto alguna otra función que la anexen buen trabajo para el autor saludos.",
+      "thread": "06/"
+    },
+    {
+      "author": "Anónimo",
+      "date": "2012-09-27",
+      "body": "excelente respuesta pero es conclusiòn pana.",
+      "thread": "07.00.00/"
+    },
+    {
+      "author": "Anónimo",
+      "date": "2015-01-05",
+      "body": "Es como escribir Haber con H, cuando lo que se quiso decir fue a ver... es como comparar el cielo con la tierra, debe HABER alguna confusión con los lenguajes.  Bueno en programación, malo en ortografía.",
+      "thread": "07.00.01/"
+    },
+    {
+      "author": "Anónimo",
+      "date": "2017-10-25",
+      "body": "Haber != a ver\r\n\r\nOjo con esto, puedes ser muy bueno en programación pero hay que echarle ortografía de vez en cuando\r\n\r\n:)",
+      "thread": "07.00.02/"
+    },
+    {
+      "author": "jorge",
+      "date": "2010-03-09",
+      "body": "haber, es como preguntar que es mejor el cielo o la tierra, entonces nacerian muchas respuestas dependiendo de cada gusto, las aves dirian el cielo y los perros dirian la tierra.\r\n\r\njava y .net hoy por hoy son muy similares con ventajas y desvenatajas de cada lago uno es muy rapido para desarrollar .net y el otro es muy bueno para manejar a objetos.\r\n\r\nyo te recomendaria que primero leas especificaciones tecnicas de cada uno despues tomes tu propia conclucion.",
+      "thread": "07.00/"
+    },
+    {
+      "author": "Anónimo",
+      "date": "2010-03-05",
+      "body": "Hola buenas, quería hacer una pregunta a los expertos de este foro.\r\n\r\nQue es mejor, Java o .NET?\r\nGracias.\r\n\r\nRaúl Gonzalez",
+      "thread": "07/"
+    },
+    {
+      "author": "admin",
+      "date": "2010-03-15",
+      "body": "Pues sería simplemente así:\r\n<code lang=\"java\">\r\nif (!x.equals(\"lol\")) {\r\n</code>",
+      "thread": "08.00.00.00/"
+    },
+    {
+      "author": "cmellior",
+      "date": "2010-03-15",
+      "body": "y para decir que son distintos es decir if (x!=\"lol\") cual seria esa funcion??",
+      "thread": "08.00.00/"
+    },
+    {
+      "author": "admin",
+      "date": "2010-03-12",
+      "body": "El error que tienes en ese código es que estás comparando las referencias de memoria a esas variables, no el contenido en sí. Para comparar objetos de tipo String debes utilizar el método equals de este modo:\r\n\r\n<code lang=\"java\">\r\npublic void prueba() {\r\n    String s = \"s\";\r\n    String h;\r\n    String j = \"sapo\";\r\n    h = j.substring(0,1);\r\n\r\n    if (s.equals(h)) {\r\n        System.out.println(\"lol\");\r\n    }\r\n}\r\n</code>\r\n\r\nSi quieres comparar cadenas independientemente de si están escritas en mayúsculas o minúsculas, utiliza el método equalsIgnoreCase.",
+      "thread": "08.00/"
+    },
+    {
+      "author": "cmellior",
+      "date": "2010-03-12",
+      "body": "buenas tengo un problema por que al validar que un string \"s\" con un substring(0,1) de sapo quiere decir q agarra la \"s\". bueno cuando valido si uno es igual al otro no lo reconoce como la misma letra a pesar de que cuando le damos un system.out.println() no nos dan espacios extras ni nada en conclusion es el mismo caracter el codigo es asi\r\n\r\n\r\npublic void prueba(){\r\nstring s = \"s\"\r\nstring h;\r\nstring j= \"sapo\";\r\nh= j.substring(0,1)\r\n\r\nif(s==h){System.out.println(\"lol\");}\r\n}\r\n\r\nentonces para concluir se tiene q el string s que es igual a la \"s\" deberia ser lo mismo q el substring de la primera posicion de la palabra sapo (es decir s) es acaso que el substring es incomparable o es hace que la posicion del string cambie a otro tipo de dato??? favor responder!!!!",
+      "thread": "08/"
+    },
+    {
+      "author": "Soni",
+      "date": "2012-08-28",
+      "body": "Ótimo, simples e completo\r\nParabens",
+      "thread": "09.00.01/"
+    },
+    {
+      "author": "admin",
+      "date": "2010-03-13",
+      "body": "Hola, la verdad es que no conozco ningún método en la api oficial de Java que tenga esa función, pero la verdad es que no se tardaría mucho en implementar. Si prefieres, he encontrado documentación de algunas implementaciones independientes: y \r\n\r\nNo sé si están disponibles para descargar, pero creo que sí.\r\n\r\nEspero haberte ayudado.",
+      "thread": "09.00/"
+    },
+    {
+      "author": "Feanor",
+      "date": "2012-08-14",
+      "body": "El Método se explica pro si solo, agrégalo a tus funciones utilitarias y listo.\r\n<code lang=\"java\">\r\npublic static String paddingString(String s, int n, char c, boolean paddingLeft) {\r\n\t\t \r\n\t\tif (s == null) \r\n\t\t{\r\n\t\t   char[] ch2 = new char[n];\r\n\t\t   Arrays.fill(ch2, c);\r\n\t\t   String resp = new String(ch2);\r\n\t\t   return resp;\t\r\n\t\t}\r\n\t\t\r\n\t\t int add = n - s.length();\r\n\t\t if(add <= 0){\r\n\t\t   return s;\r\n\t\t }\r\n\t\t\r\n\t\t StringBuffer str = new StringBuffer(s);\r\n\t\t char[] ch = new char[add];\r\n\t\t Arrays.fill(ch, c);\r\n\t\t if(paddingLeft){\r\n\t\t   str.insert(0, ch);\r\n\t\t }else{\r\n\t\t   str.append(ch);\r\n\t\t }\r\n\t\t\r\n\t\t return str.toString();\r\n\t}\r\n</code>",
+      "thread": "09.01/"
+    },
+    {
+      "author": "Anónimo",
+      "date": "2010-03-13",
+      "body": "Hola:\r\ntengo el siguiente problema, tengo que formatear varias string, conun formato fijo es decir, por ejmplo\r\nstr = \"CARLOS\" tiene que tener un largo fijo de 20. en .net y en oracle existen funciones como lpad o padleft, pero en Java no la encuentro. Espero me puedan ayudar.\r\n\r\nel string de ejemplo debe quedar así:\r\nstr= \"CARLOS              \"\r\n\r\n\r\nMUCHAS GRACIAS...",
+      "thread": "09/"
+    },
+    {
+      "author": "admin",
+      "date": "2010-04-16",
+      "body": "<p>\r\n\tNo sé exactamente a qué te refieres, pero te puedo decir q en Java, el carácter &#39;a&#39; es distinto de &#39;A&#39;, por lo que tendrías que buscar las mayúsculas. Si quieres explícalo un poco más a ver qué se puede hacer.</p>\r\n<p>\r\n\tUn saludo.</p>",
+      "thread": "0a.00/"
+    },
+    {
+      "author": "lupillo",
+      "date": "2010-04-16",
+      "body": "como puedo separar las mayusculas de los demas signos en una cadena,,,",
+      "thread": "0a/"
+    },
+    {
+      "author": "admin",
+      "date": "2010-04-17",
+      "body": "<p>Gracias @lupillo, he editado tu comentario para que sea más sencillo ver el código.</p>\r\n<p>Espero que haya muchas más aportaciones como la tuya.</p>",
+      "thread": "0b.00/"
+    },
+    {
+      "author": "Anónimo",
+      "date": "2012-11-21",
+      "body": "no es muy largo para el ejercicio???? es decir separar letras de simbolos no seria tan complicado!",
+      "thread": "0b.01/"
+    },
+    {
+      "author": "lupillo",
+      "date": "2010-04-16",
+      "body": "separar mayusculas, y simbolos   de una cadena de strings:\r\nya estuvo como quiera gracias aqui esta el codigo por si lo necesita alguien \r\n\r\n<code lang=\"java\">\r\nchar[] M = {'A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'I', 'J', 'K', 'L', 'M', 'N',\r\n                        'O', 'P', 'Q', 'R', 'S', 'T', 'U', 'V', 'W', 'X', 'Y', 'Z'};\r\npublic String separar (char[] letras)\r\n    {\r\n      \r\n     for (int x = 0 ; x < letras.length ; x++)\r\n        {\r\n        int a=1; \r\n            for (int y = 0 ; y < M.length ; y++)\r\n            {\r\n                if (letras [x] == M [y])\r\n                {\r\n                    cad = cad + letras [x] + \"'\";\r\n                    a=0;\r\n\r\n                }\r\n\r\n            }\r\n            if (a==1)\r\n            cad1 = cad1 + letras [x] + \"'\";\r\n        }\r\n        return (cad + \",\" + cad1);\r\n\r\n    }\r\n</code>",
+      "thread": "0b/"
+    },
+    {
+      "author": "marlon0224",
+      "date": "2010-06-20",
+      "body": "Bueno aca un pequeño link espero que te ayude\r\n<pre> \r\n\r\n\r\n</pre>",
+      "thread": "0d/"
+    },
+    {
+      "author": "matew",
+      "date": "2011-05-10",
+      "body": "En la carrera de ing en sistemas no aprenderas solo java, sino otros lenguajes mas,...",
+      "thread": "0e.00/"
+    },
+    {
+      "author": "Anónimo",
+      "date": "2010-10-04",
+      "body": "pues muchas gracias por el aporte es perfecto ya que soy estudiante de Ing. en sistemas computacionales y el lenguaje \r\nque uso es Java me sierve mucho aprender con ejemplos garcias.",
+      "thread": "0e/"
+    },
+    {
+      "author": "Anónimo",
+      "date": "2010-10-23",
+      "body": "Demasiado buena esta pag soy estudiante de ING en computacion del Instituto Tecnologico de Costa Rica y me parece demasiado buena porque dan ejemplos entonces uno parte de ahi para crear lo propio :D XD ......",
+      "thread": "0f/"
+    },
+    {
+      "author": "admin",
+      "date": "2010-11-16",
+      "body": "<p>\r\n\tTendrás que utilizar la clase Stack. Esta clase dispone de los métodos push y pop.</p>\r\n<p>\r\n\tPush añade un elemento en la cima de la pila y pop lo extrae. Lo demás es trabajo tuyo, tendrás que pensar un poco.</p>",
+      "thread": "0g.00/"
+    },
+    {
+      "author": "como separo una  palabra en letras en java",
+      "date": "2010-11-16",
+      "body": "Hola\r\n Dsculpen estoy relazando un trabajo en de programacion en java\r\n\r\nlo que quiero es hacer un programa son pilas que compare una  palabra y que me diga si es palindroma o no \r\n\r\n pero utilizando pilas\r\nxfavor\r\n espero me puedan ayudar\r\nse los agradeceria mucho",
+      "thread": "0g/"
+    },
+    {
+      "author": "Anónimo",
+      "date": "2011-01-20",
+      "body": "Necesito ayuda, que hacer si quiero leer un archivo en .txt \r\ny asignar sus valores a atributos de un objeto.\r\nes como una tabla:\r\n\r\nJuan               123\r\nOscar              233\r\nMarco              7253\r\nJonathan         8362\r\n\r\ndigamos que ese es mi archivo en txt y necesito\r\npor ejemplo que a un objeto qe vaya a crear en java\r\nse le asigne el primer nombre como atributo\r\nal siguiente objeto se le asignaria oscar...\r\ny asi mismo con los numeros u__u\r\nme urge es qe es un proyecto de orientada a objetos :(\r\nsi pueden orientarme porfaa (:",
+      "thread": "0h/"
+    },
+    {
+      "author": "TRONAO",
+      "date": "2011-10-05",
+      "body": "Si alguien sabe la espuesta a esta pregunta me hará feliz",
+      "thread": "0i.00/"
+    },
+    {
+      "author": "Nito",
+      "date": "2011-02-24",
+      "body": "Intento realizar este ejercicio:\r\nEscribir en Java los siguientes métodos:\r\n String floatToString(float numero)\r\nMétodo que recibe un número de tipo float y devuelve una cadena de caracteres con su representación en coma flotante según el estándar IEEE754 de precisión simple, según se ve en el ejemplo.\r\n float stringToFloat(String cadenaIEEE754)\r\nMétodo que recibe una cadena de caracteres con la representación de un número en coma flotante según el estándar IEEE754 de precisión simple, y devuelve un float con el valor de dicho número. (La cadena tiene el formato exacto que se ve en el ejemplo)\r\nEjemplo: float Cadena IEEE754\r\n7\r\n“0 10000001 11000000000000000000000”\r\n-28\r\n“1 10000011 11000000000000000000000”\r\n7.5\r\n“0 10000001 11100000000000000000000”\r\nEl formato de la cadena que se devuelve en el primer método y se recibe en el segundo método tiene el mismo formato: signo, exponente y mantisa separados por un espacio.\r\n No se pueden emplear métodos de la clase String, Integer y Byte.\r\n\r\nBueno, yo consigo codificar (de la primera parte), hasta el punto de q guardo en una cadena String el valor en binario del entero, y el otra el valor en binario del decimal, pero no sé como normalizar si utilizar un parse.Float les paso lo que tengo hehco de mi código, y a ver si me pueden ayudar. gracias\r\nfloat numero= -4.5F;\r\n\t\tint signo;\r\n\t\tif (numero<0){\r\n\t\t\tsigno=1;\r\n\t\t\tnumero=numero*-1;\r\n\t\t\t}\r\n\t\telse {signo=0;\r\n\t\t\t\t}\r\n\t\t\t\r\n\t\tint entero = (int)numero;\r\n\t\t\r\n\t\t\r\n\t\tint resto;\t\t\r\n\t\tString a=\"\";\r\n\t\t\r\n\t\tint cociente=entero;\r\n\t\tif (entero==0){\r\n\t\t\tresto=cociente%2;\t\r\n\t\t\tcociente=cociente/2;\r\n\t\t\ta=resto+a;\r\n\t\t}\r\n\t\tdo{ resto=cociente%2;\t\r\n\t\t\tcociente=cociente/2;\r\n\t\t\ta=resto+a;\t\t\t\r\n\t\t}while (cociente>=1);\r\n\t\t\r\n\t\tfloat decimal = numero-entero;\r\n\t\tString b=\"\";\r\n\t\tdo{\tfloat aBinario=decimal*2;\r\n\t\t\tint caracteres=(int)aBinario;\r\n\t\t\tdecimal=aBinario-caracteres;\r\n\t\t\tb=caracteres+b;\r\n\t\t} while (decimal>0);\r\n\t\tString binario=a+\".\"+b;",
+      "thread": "0i/"
+    },
+    {
+      "author": "Anónimo",
+      "date": "2011-03-12",
+      "body": "me parece que trim como enmuchos lenguajes de programacion para quein no lo sepa\r\nString a = trim(\"   sdasda    \");\r\n\r\nquedara...\r\n\r\na = \"sdasda\"\r\nsin espacios al principio ni al final de la cadena.",
+      "thread": "0j/"
+    },
+    {
+      "author": "Anónimo",
+      "date": "2011-04-07",
+      "body": "HOLA QUISIERA QUE ME AYUDEN CON EL CODIGO PARA CORTAR PEDASO A PEDASO UNA CADENA\r\nEJM \r\n\r\nCADENA=\"ASDAS HOLA ASDASD HOLA SDAS HOLA \";\r\n\r\nQUE COPIES DESDE ASDAS HASTA HOLA \r\nDEAHI SALTE Y DE NUEVO HAGA LO MISMO",
+      "thread": "0k/"
+    },
+    {
+      "author": "jennifer",
+      "date": "2011-04-23",
+      "body": "Hola!!\r\n\r\nMuchas gracias por tus ejemplos, me fueron de mucha ayuda. Cuídate!!",
+      "thread": "0l/"
+    },
+    {
+      "author": "admin",
+      "date": "2011-04-24",
+      "body": "<p>\r\n\tHola, paso a responder tu duda:</p>\r\n<p>\r\n\tCuando tú haces:</p>\r\n<p>\r\n\t<code lang=\"java\">datoba = a.substring(1, l-1);</code></p>\r\n<p>\r\n\tla cadena a no se modifica, queda tal cual estaba antes de ejecutar el método. En Java la clase String es inmutable, por lo que deberás asignar la salida del método a otro String, como bien haces.</p>",
+      "thread": "0m.00/"
+    },
+    {
+      "author": "alejandro",
+      "date": "2011-04-23",
+      "body": "<p>Hola, bueas tardes, tengo una pregunta... Tengo una cadena asi más o menos:</p>\r\n<blockcode lang=\"java\">\r\nstring a= @23#¿52?ªvarª ;\r\n</blockcode>\r\n<p>lo que necesito es sacar los datos importantes como 23 52 y var y guardarlo en diferentes cadenas de datos...lo que tengo es:</p>\r\n<blockcode lang=\"java\">\r\nint flagi=0, flagf=0,Lmax=0,Lmin=0;\r\n        int l= a.length();\r\n        for (int i=0; i<l;i++){\r\n            char q = a.charAt(i);\r\n            if (q=='@'){\r\n                flagi=1;\r\n            }if (q=='#'){\r\n                flagf=1;\r\n            }if  ((flagf==1)&&(flagi==1)){\r\n                datolma = a.substring(1,l-1);\r\n            }\r\n            flagi=0;\r\n            flagf=0;\r\n            for (int k=0; k<l;k++){\r\n            q = a.charAt(k);\r\n            if (q=='¿'){\r\n                flagf=1;\r\n            }if (q=='?'){\r\n                flagf=1;\r\n            }\r\n            if  ((flagf==1)&&(flagi==1)){\r\n                datolmi = a.substring(1,l-1);\r\n            }\r\n            }\r\n            flagi=0;\r\n            flagf=0;\r\n            for (int j=0; j<l;j++){\r\n                q = a.charAt(j);\r\n            if (q=='ª'){\r\n                flagf=1;\r\n            }if (q=='º'){\r\n                flagf=1;\r\n            }\r\n            if  ((flagf==1)&&(flagi==1)){\r\n                datoba = a.substring(1,l-1);\r\n            }\r\n        }\r\n    }}\r\n</blockcode>\r\n<p>mi pregunta principal es: cuando hago a.substring(1,l-1); estoy sacando los datos que necesito lo que no se es que si en a queda guardada la cadena inicial o queda guardada la nueva cadena sin los datos que le saque... gracias por su ayuda</p>",
+      "thread": "0m/"
+    },
+    {
+      "author": "jmonk",
+      "date": "2013-01-10",
+      "body": "Una respuesta con mucha clase. Si señor.\r\n\r\nFantástico blog. Gracias.",
+      "thread": "0n.00.00/"
+    },
+    {
+      "author": "admin",
+      "date": "2011-05-05",
+      "body": "En estos casos lo mejor es:\r\n\r\n",
+      "thread": "0n.00/"
+    },
+    {
+      "author": "fernando",
+      "date": "2011-05-04",
+      "body": "hola soy nuebo en eclipse y quiero aprender me puedes ayudar",
+      "thread": "0n/"
+    },
+    {
+      "author": "Anónimo",
+      "date": "2011-06-09",
+      "body": "Hola lo que quiero lograr es extraer los caracteres que \r\nahi despues del ultimo punto de una cadena..\r\n\r\nLo he intentado con aplit pero aun no lo consigop... Me pueden ayudar??\r\n\r\nDe antemano gracias...",
+      "thread": "0o/"
+    },
+    {
+      "author": "Anónimo",
+      "date": "2011-10-29",
+      "body": "como hago par encontrar una palabra en un texto y su ubicacion (ej \"ver\" empieza en 3 hasta 6)",
+      "thread": "0p/"
+    },
+    {
+      "author": "Anónimo",
+      "date": "2011-12-05",
+      "body": "quiero separar un string con la funcion split y la quiero separar por cualquier caracter y por salto de linia. Pongo esto:\r\n\r\n\r\n                    String[] l2 = l[j].split(\"(\\\\s|\\\\W){1,}\");\r\n\r\nPero nose como añadir que tambien me separe por el salto de linia, si me pudierais responder seria de gran ayuda. Muchas gracias",
+      "thread": "0q/"
+    },
+    {
+      "author": "lisbet",
+      "date": "2012-02-06",
+      "body": "hola tengo un problema y es que quiero capturar una cadena pero no kiero utilizar el split (usando cracteres ) hay otra forma de obtener la cadena porfa lo necesito urgentesi alguien puede ayudarme \r\nse lo agradeceria",
+      "thread": "0r/"
+    },
+    {
+      "author": "Anónimo",
+      "date": "2012-02-09",
+      "body": "hola tengo un problema.\r\n\r\ntengo un txt con el diguiente formato:\r\nalberto,20122\r\ngraciela,201205\r\npedro,20123\r\n\r\nla cosa es que esoy haciendo un jframe para logeo pero al leer el archivo solo me recupera la primera linea del txt aqui esta el codigo.\r\n\r\n try {\r\n           String finduser = txtuser.getText();\r\n           String findpass = String.valueOf(txtcontra.getPassword());\r\n           FileReader archivo = new FileReader(\"verif.txt\");\r\n           BufferedReader br = new BufferedReader(archivo);\r\n           String linea ;\r\n           linea=br.readLine();\r\n           if (linea!=null)\r\n           {\r\n              do{\r\n                try{\r\n                   \r\n                    String usuarios= linea.split(\",\") [0];//automaticamente me trae un array\r\n                    String contras= linea.split(\",\") [1];\r\n      \r\n\r\n                    if (usuarios.equals(finduser.toString())&& contras.equals(findpass)){\r\n                            JOptionPane.showMessageDialog(rootPane, \"BIENVENIDO \" + usuarios );\r\n                    }else {\r\n                        JOptionPane.showMessageDialog(rootPane, \"Usuario y password incorrectos\");\r\n                    }\r\n                                          \r\n                   linea = br.readLine();\r\n                                     \r\n                }catch  (Exception e) {\r\n                JOptionPane.showMessageDialog(rootPane, e.toString());\r\n                }\r\n               }while(linea!=null);\r\n              br.close();\r\n              archivo.close();\r\n           }\r\n           \r\n           }catch(Exception e){\r\n         JOptionPane.showMessageDialog(rootPane, e.toString());\r\n       }\r\nespero me puedan ayudar de antemano muchas Gracias",
+      "thread": "0s/"
+    },
+    {
+      "author": "Leo",
+      "date": "2012-02-27",
+      "body": "Bueno, lo que pasa es que debo sumar todos los elementos de una fila ingresados desde un texto separados por linea.\r\nel problema que tengo es que al intentar sumarlo me queda si lo multiplicara por 2, ya que suma dos veces la misma linea, trate con un split, pero no se usar el split que deje separadas las variables por espacio.\r\ngracias de antemano si alguien sabe la respuesta",
+      "thread": "0t/"
+    },
+    {
+      "author": "Roberth",
+      "date": "2012-03-05",
+      "body": "Yo tengo un problema, soy nuevo en java y estoy leyendo un fichero txt que esta desordenado, he logrado leer el fichero y meterlo en una arraylist de string, y despues quiero recorrer el arraylist y buscar 3 palabras y en la linea que las encuentre grabarlas en un String[] para tener una estructura y poderla usar despues como especie de reporte, pero tengo dos problemas, el primero:\r\n\r\ncuando agrego la linea al arraylist no me deja hacer trim() porque yo se que el fichero origen tiene espacios el inicio y final de cada linea, me gustaria grabarlos al arraylist sin los espacios al inicio y fin. pongo la porcion de codigo:\r\n\r\n\tprivate static ArrayList<String[]> leerFile() throws IOException\r\n\t{\r\n\t\tString nombre = obtenerRuta() + \"\\\\Datos\\\\LISTA.TXT\";\r\n\t\tString linea;\r\n\t\tArrayList<String[]> lineaToda = new ArrayList<String[]>();\r\n\t\tString[] fichero, creacion, expiracion, ultimoAcceso;\r\n\t\tArrayList<String[]> files = new ArrayList<>();\r\n\t\t\r\n\t\ttry (BufferedReader lee = new BufferedReader(new FileReader(nombre)))\r\n\t\t{\r\n\t\t\t//lee.readLine();\r\n\t\t\tString str1=new String(\"0CLUSTER\");\r\n\t\t\t\r\n\t\t\twhile ((linea = lee.readLine()) != null)  \r\n\t\t\t{\t\r\n\t\t\t\tlineaToda.add(linea.split(\";\"));  //Este si que lo deja hacer pero me es innecesario pues no viene. \r\n  \t//\t\t\tlineaToda.add(trim(linea));       NO ME LO PERMITE\r\n\t\t\t\tiFiles.contador++;           \t\r\n\t\t\t}\r\n\t\t\tSystem.out.println(\"inserto: \" + lineaToda.size() + \" Lineas.\");\r\n\t\t\tfor(int i=0; i < lineaToda.size(); i++) \r\n\t\t\t{\r\n\t\t\t\t     \r\nEl otro problema que tengo es que quiero recorrer el arraylist y buscar las palabras usando este codigo pero asumo que entra en el for pero no hace el syso porque no puede comparar las primeras 8 posiciones con el valor de str1, si hago un for para recorrer el arraylist y listar cada linea me sale un chorizo que no entiendo. algo que al final pone esto: \"@3e25a5\" y no es legible.\r\n\r\n                                        if (lineaToda.subList(0, 7).equals(str1))\r\n\t\t\t\t\tSystem.out.println(\"encontro 0CLUSTER:\\t \" + i + lineaToda.get(i));\r\n\t\t\t}\r\n\t\t\treturn files; \t\t\t\t\t\t\r\n\t\t}\t\t\r\n\t}\r\n\r\nhe  modelado los datos asi: con su constructor, gettings and setings y el metodo toString.\r\n\r\npublic class iFiles \r\n{\r\n\tpublic static int contador = 0;\r\n\t\r\n\tprivate String lineaToda;\r\n\t\r\n\tprivate String fichero;\r\n\tprivate String creacion;\r\n\tprivate String expiracion;\r\n\tprivate String ultimoAcceso;\r\n\tpublic iFiles(String lineaToda, String fichero, String creacion,\r\n\t\t\tString expiracion, String ultimoAcceso) {\r\n\t\tsuper();\r\n\t\tthis.lineaToda = lineaToda;\r\n\t\tthis.fichero = fichero;\r\n\t\tthis.creacion = creacion;\r\n\t\tthis.expiracion = expiracion;\r\n\t\tthis.ultimoAcceso = ultimoAcceso;\r\n\t}\r\n\tpublic static int getContador() {\r\n\t\treturn contador;\r\n\t}\r\n\tpublic static void setContador(int contador) {\r\n\t\tiFiles.contador = contador;\r\n\t}\r\n\tpublic String getLineaToda() {\r\n\t\treturn lineaToda;\r\n\t}\r\n\tpublic void setLineaToda(String lineaToda) {\r\n\t\tthis.lineaToda = lineaToda;\r\n\t}\r\n\tpublic String getFichero() {\r\n\t\treturn fichero;\r\n\t}\r\n\tpublic void setFichero(String fichero) {\r\n\t\tthis.fichero = fichero;\r\n\t}\r\n\tpublic String getCreacion() {\r\n\t\treturn creacion;\r\n\t}\r\n\tpublic void setCreacion(String creacion) {\r\n\t\tthis.creacion = creacion;\r\n\t}\r\n\tpublic String getExpiracion() {\r\n\t\treturn expiracion;\r\n\t}\r\n\tpublic void setExpiracion(String expiracion) {\r\n\t\tthis.expiracion = expiracion;\r\n\t}\r\n\tpublic String getUltimoAcceso() {\r\n\t\treturn ultimoAcceso;\r\n\t}\r\n\tpublic void setUltimoAcceso(String ultimoAcceso) {\r\n\t\tthis.ultimoAcceso = ultimoAcceso;\r\n\t}\r\n\t\r\n\t@Override\r\n\tpublic String toString() {\r\n\t\treturn \"iFiles [lineaToda=\" + lineaToda + \", fichero=\" + fichero\r\n\t\t\t\t+ \", creacion=\" + creacion + \", expiracion=\" + expiracion\r\n\t\t\t\t+ \", ultimoAcceso=\" + ultimoAcceso + \"]\";\r\n\t}\r\n\r\nalguna ayuda.....",
+      "thread": "0u/"
+    },
+    {
+      "author": "Vaiolet",
+      "date": "2012-03-09",
+      "body": "Necesito asr un programa para convertir la fecha  de este modo 02/04/99 a este 2 de abril de 1999\r\ntengo la idea   usando substring pero..  podrias darme algun consejo o ejemplo?",
+      "thread": "0v/"
+    },
+    {
+      "author": "Jenny",
+      "date": "2012-04-18",
+      "body": "hola! m podrian ayudar??\r\n\r\nnecesito validar una cadena como esta: =5*A15+BC96-D2/10\r\nla cual ya m sale... ahora el unico problem es que tengo q marcar los siguientes errores creo que es con un charAt pero no se como hacerlo. por ejemplo si la cadena tiene el sig. formato enviar error:\r\n\r\n=10AB\r\n\r\n=10AB3C1\r\n\r\n=C1B + 5",
+      "thread": "0w/"
+    },
+    {
+      "author": "Pedro",
+      "date": "2012-06-05",
+      "body": "OCUPO AYUDA: leo un archivo .txt el cual cuenta con 131 lineas, 4 columnas y la 3ra columna cuenta con numeros los cuales los tengo que obtener todos los numeros de esa columna que eso ya lo tengo hecho, lo cual los guardo en un arreglo y ordeno el arreglo. ya ordenado el arreglo tengo un ciclo donde va agarra la primera posicion del arreglo ocea agarra supongamos un numero 08210, ahora este numero lo tengo que buscar en el archivo .txt y si lo encuentra en la linea 6, que me imprima la linea 6 completa donde se encontro el numero. ya tengo una condicion donde me busca el numero y me imprime la linea pero kiero que la condicion me recorra el arreglo y que los imprima ordenados.\r\nPorfavor quien pueda ayudarme\r\nDejo un segmento de codigo para que vean a que me refiero:\r\n\r\n/*\r\n * \r\n\r\n package hashMap;\r\n\r\n import java.awt.List;\r\n import java.io.BufferedReader;\r\n import java.io.FileReader;\r\n import java.io.FileWriter;\r\n import java.io.IOException;\r\n import java.util.ArrayList;\r\n import java.util.Collections;\r\n import java.util.HashMap;\r\n import java.util.Iterator;\r\n import java.util.LinkedHashMap;\r\n import java.util.Map;\r\n import java.util.Set;\r\n import java.util.SortedMap;\r\n import java.util.TreeMap;\r\n import java.util.TreeSet;\r\n\r\n public class hashMap {\r\n\r\n private static final TreeMap MapmapOrdenado = null;\r\n\r\n public static void main(String args[]) {\r\n\r\n // Ordenar un Map por Key\r\n\r\n Map miMap = new HashMap();\r\n\r\n miMap.put( \"2\",\"pedro\");\r\n miMap.put( \"1\", \"jesus\");\r\n miMap.put( \"4\", \"fernanda\");\r\n miMap.put( \"3\",\"ariana\");\r\n\r\n // System.out.println(miMap);\r\n\r\n Map mapOrdenado = new TreeMap(miMap);\r\n Set ref = mapOrdenado.keySet();\r\n Iterator it = ref.iterator();\r\n\r\n\r\n while (it.hasNext()) {\r\n System.out.println((String) it.next());\r\n\r\n }\r\n\r\n\r\n }\r\n }\r\n\r\n */\r\n\r\n/*\r\n package hashMap;\r\n\r\n import java.util.HashMap;\r\n import java.util.Iterator;\r\n import java.util.Map;\r\n import java.util.TreeMap;\r\n public class hashMap {\r\n public static void main(String [] args){\r\n Map map = new HashMap(); // hash table\r\n map = new TreeMap(); // sorted map\r\n\r\n // Agrego pares al map\r\n addToHashMap(map, \"HOLA\", new Integer(10));\r\n addToHashMap(map, \"QUE\", new Integer(11));\r\n // INTENTO AGREGAR UN DUPLICADO\r\n addToHashMap(map, \"HOLA\", new Integer(1));\r\n addToHashMap(map, \"TAL\", new Integer(15));\r\n\r\n // imprimo resultado\r\n // recorro la coleccion por las claves (las palabras)\r\n Iterator it = map.keySet().iterator();\r\n while (it.hasNext()) {\r\n // Get Clave\r\n String clave = (String) it.next();\r\n Integer numero = (Integer) map.get(clave); \r\n // Imprimo. \r\n System.out.println(\"La clave : \" + clave + \" va con numero \" + numero.intValue());\r\n } \r\n\r\n }\r\n private static void addToHashMap(Map map, String clave, Integer valor) {\r\n if (!map.isEmpty()){\r\n\r\n\r\n Integer find = (Integer)map.get(clave);\r\n if (find==null){\r\n // No encontré la clave la agrego\r\n map.put(clave, valor); \r\n\r\n }\r\n } else {\r\n // el hash esta vacio la agrego\r\n map.put(clave, valor);\r\n }\r\n }\r\n }\r\n // espero te sirva, saludos \r\n\r\n */\r\n\r\n\r\nimport java.io.BufferedReader;\r\nimport java.io.FileNotFoundException;\r\nimport java.io.FileReader;\r\nimport java.io.FileWriter;\r\nimport java.io.IOException;\r\nimport java.io.PrintWriter;\r\nimport java.lang.reflect.Array;\r\nimport java.util.HashMap;\r\nimport java.util.Iterator;\r\nimport java.util.Map;\r\nimport java.util.StringTokenizer;\r\nimport java.util.TreeMap;\r\n\r\npublic class Main {\r\n\tpublic static void main(String[] args) {\r\n\r\n\t\t\t\t// /////////////////////////////////////////////////////////////////////////////////////////////////\r\n\t\tString ArchivoAnomalias = \"C:/refo/Anomalias.D\"; // se le asigna el\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t // nombre al archivo\r\n\t\tString ArchivoLecturas = \"C:/refo/Lecturas.D\";\r\n\t\tString ArchivoRefoleo = \"C:/refo/Refoleo.D\";\r\n\r\n\t\tFileWriter fw1 = null; // la extension al archivo\r\n\t\tFileWriter fw2 = null; // la extension al archivo\r\n\t\tFileWriter fw3 = null; // la extension al archivo\r\n\r\n\t\tBufferedReader leer = null;\r\n\t\tBufferedReader leer2 = null;\r\n\r\n\t\t// //// CREACION DE ARCHIVO lecturas ////////\r\n\r\n\t\t// ///////////////////////// ---> lecturas LEEMOS EL ARCHIVO Y / ESCRIBIMOS <---\r\n\t\t// ////////////////////////////////////////////////////////////////\r\n\t\ttry {\r\n\r\n\t\t\tFileReader entrada = null;\r\n\t\t\tFileReader entrada2 = null;\r\n\r\n\t\t\tentrada = new FileReader(\"C:/refo/1333206.D\");\r\n\t\t\tint c;\r\n\t\t\tint columna = 1;\r\n\t\t\tint renglon = 1;\r\n\t\t\tint indice = 0;\r\n\t\t\tint aux;\r\n\t\t\tint arreglo[] = new int[130];\r\n\t\t\tString numero = \"\";\r\n\r\n\t\t\twhile ((c = entrada.read()) != -1) {\r\n\r\n\t\t\t\tif (((char) c) == 10) {\r\n\t\t\t\t\trenglon++;\r\n\t\t\t\t\tcolumna = 1;\r\n\t\t\t\t\t//\r\n\t\t\t\t}\r\n\r\n\t\t\t\tif (renglon >= 2 && renglon <= 131) {\r\n\t\t\t\t\t// System.out.println(\"despues \"+renglon);\r\n\t\t\t\t\tif (columna > 123 && columna < 130) {\r\n\t\t\t\t\t\tnumero += String.valueOf((char) c);\r\n\t\t\t\t\t}\r\n\r\n\t\t\t\t\tcolumna += 1;\r\n\r\n\t\t\t\t\tif (columna == 130) {\r\n\t\t\t\t\t\tarreglo[indice] = Integer.valueOf(numero);\r\n\t\t\t\t\t\tnumero = \"\";\r\n\t\t\t\t\t\tindice++;\r\n\t\t\t\t\t\t// System.out.println(numero);\r\n\t\t\t\t\t}\r\n\t\t\t\t}\r\n\t\t\t}\r\n\t\t\t// ===========================\r\n\t\t\tint i=0, j=0;\r\n\t\t\tint temp;\r\n\t\t\tfor (i = 0; i <= arreglo.length-1; i++) \r\n\t\t\t { \r\n\t\t\t for (j = i + 1; j < arreglo.length; j++) \r\n\t\t\t { \r\n\t\t\t if (arreglo[j] < arreglo[i]) \r\n\t\t\t { \r\n\t\t\t temp = arreglo[j]; \r\n\t\t\t arreglo[j] = arreglo[i]; \r\n\t\t\t arreglo[i] = temp; \r\n\t\t\t } \r\n\t\t\t } \r\n\t\t\t } \r\n\t\t\t\r\n\t\t\tfor (int p = 0; p <= arreglo.length-1; p++) \r\n\t\t\t { \r\n\t\t\t\t//System.out.println(arreglo[p]);\r\n\t\t\t }\r\n\r\n\t\t\t// //////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////\r\n\t\t\t// Resetamos las variables\r\n\t\t\tcolumna = 1;\r\n\t\t\trenglon = 1;\r\n\t\t\tindice = 0;\r\n\t\t\tnumero = \"\";\r\n\t\t\tint contador = 1;\r\n\t\t\tentrada = new FileReader(\"C:/refo/1333206.D\");\r\n\t\t\tentrada2 = new FileReader(\"C:/refo/1333206.D\");\r\n\t\t\tleer = new BufferedReader(entrada2);\r\n\t\t\tleer2 = new BufferedReader(entrada);\r\n\r\n\t\t\t// fw3 = new FileWriter( ArchivoLecturas );\r\n\t\t\tString linea = \"\";\r\n\r\n\t\t\t// CREAMOS EL ARCHIVO LECTURAS\r\n\t\t\tfw2 = new FileWriter(ArchivoLecturas);\r\n PrintWriter salArch = new PrintWriter(fw2);\r\n\t\t\t\r\n\t\t\tint p = 0;\r\n\r\n\t\t\tBufferedReader br = new BufferedReader(new FileReader(\"C:/refo/1333206.D\"));\r\n\t\t\tString line = \"\";\r\n\r\n\t\t\t/*\r\n-------------------->>>>>>aki lo busco con el numero y si me imprime la linea donde encuentra el numero, pero kiero que la condicion sea con la del arreglo.\r\n\r\n\t\t\t while ( (line=br.readLine()) != null ) {\r\n\t\t\t //System.out.println(line);\r\n\t\t\t \r\n\t\t\t if(line.indexOf(\"103430\") != -1){\r\n\t\t\t \r\n\t\t\t System.out.println(line); \r\n\t\t\t salArch.print(line); i++; }\r\n\t\t\t // \r\n\t\t\t } */\r\n----------->>>> aki es donde kiero que me recorra el arreglo para que me los imprima ordenadas las lineas en base a\r\n los numeros del arreglo.\r\n\t\t\t while ( (line=br.readLine()) != null ) {\r\n\r\n\t\t\t\t line.indexOf(String.valueOf(arreglo[p] != -1)); \r\n\t\t\t {\t \r\n\t\t\t\t \r\n\t\t\t\t System.out.println(line);\r\n\t\t\t\t //salArch.print(line+\"\\n\");\r\n\r\n\t\t\t } \r\n\t\t\t }\r\n\r\n\t\t} catch (FileNotFoundException e) {\r\n\t\t\te.printStackTrace();\r\n\t\t} catch (IOException e) {\r\n\t\t\te.printStackTrace();\r\n\t\t}\r\n\r\n\t}\r\n}",
+      "thread": "0x/"
+    },
+    {
+      "author": "Anónimo",
+      "date": "2012-06-20",
+      "body": "<code lang=\"java\" tytle=\"WdWatt.java\">\r\npublic final class WdWatt implements Serializable{\r\npublic static void main(String [] args){\r\n}\r\n}\r\n</code>",
+      "thread": "0z/"
+    },
+    {
+      "author": "Eddy Sánchez",
+      "date": "2012-07-06",
+      "body": "Hola, esperando encontrar ayuda... Soy nuevo en Java (NetBeans) y debo hacer lo siguiente...\r\nTengo un archivo txt con la siguiente info\r\n-------------------------------------------\r\n1111     2222     3333\r\n4444     5555     66690\r\n\r\nEste es el párrafo a extraer\r\n\r\n777777777\r\n--------------------------------------------\r\nLo que necesito es extraer el párrafo interno (cabe recalcar que el párrafo unas veces ocupa una sola línea otras veces ocupa dos y así...)\r\n\r\ncabe señalar, además, que tengo como referencia, para extraerlo, que antes del párrafo aparece siempre el número 66690, pero específicamente este número es aleatorio, es decir, una veces es 66680, otras ves es 56659, etc...\r\n\r\nOtra referencia que tengo es que el número que está después del párrafo siempre es el mismo 777777777\r\n\r\nPorfísima si alguien me puede ayudar, me super urge... Estaré pendiente aquí para saber la respuesta, o si me la pueden mandar a mi email: eddsacx@gmail.com",
+      "thread": "110/"
+    },
+    {
+      "author": "Victor Luna",
+      "date": "2012-07-16",
+      "body": "buen dia, podrian decirme como hacer en netbeasn para yo ingresar un texto \"camisa\" y este se muestre \"c-a-m-i-s-a\", espero me envien la solucion a mi msn luna12d@hotmail.com",
+      "thread": "111/"
+    },
+    {
+      "author": "colochos10",
+      "date": "2012-10-15",
+      "body": "amigos encesito ayuda con este examen que necesito resolver aun no tengo mucho conocimiento de java y les agradeceria si me brindan su ayuda con esto:\r\n\r\n\r\nLa Central Telefonica del ICE procesa los mensajes de Texto para teléfonos prepago de la siguiente forma:\r\n\r\n1.\tA como van entrando los mensajes los procesa y  calcula el costo de cada uno. \r\n2.\tPara el cobro de los mensajes de texto se toma en cuenta lo siguiente:\r\na.\tSe calcula un costo base dependiendo de la longitud del mensaje. (Método prívate int longitudMensaje(String) ) (2 pts.)\r\ni.\t1 a 10 caracteres : \t\t50 colones por mensaje\r\nii.\t11 a  20 caracteres: \t\t100 colones por mensaje\r\niii.\t21 caracteres en adelante: \t200 colones por mensaje\r\nb.\tSe realiza un cobro extra si el mensaje posee números, por cada número se cobra 1 colón adicional. (Método prívate int cobroAdicional(String)) (5 pts.)\r\nc.\tSi el mensaje indica alguna dirección de correo ( maria@gmail.com) , se incrementa el cobro a 10 colones adicionales. (Método prívate boolean tieneDireccion(String)). (2 pts.)\r\nd.\tLa central realiza un control de calidad en los mensajes y para evitar esos molestos anuncios de ventas, cada ocasión que un mensaje indica la palabra VENTA, PROMOCION, COMPRA, realiza el cobro respectivo más 10 colones. (Método prívate boolean  esVenta(String)).  (5 pts.)\r\ne.\tDe acuerdo a los puntos a,b,c y d anteriores se calcula el costo del mensaje. (Método prívate int costoMensaje(String)). (5 pts.)\r\n\r\n3.\tDefina una clase TelefonoPrepago, que posea un atributo de tipo int con el saldo actual del teléfono, además deberá tener  un método constructor que reciba el saldo actual del teléfono.\r\n4.\tLa clase deberá tener un método public String rebajarMensaje(String) que reciba el mensaje a enviar y retorne una hilera indicando el costo total del mensaje y el saldo actual después del envío (debe rebajar el costo del mensaje al atributo del saldo actual) si el saldo actual del teléfono es insuficiente deberá indicarlo y no rebajar el saldo. (10 pts.)\r\n5.\tAdemás deberá existir un método public String toString() que retorne el saldo actual. (2 pts.)\r\n6.\tEl programa principal (main) no debe ser interactivo, la comunicación con el objeto debe realizarse utilizando las interfaces. Es decir, no solicite al usuario los datos de entrada sino que construya los objetos asignando directamente los valores al atributo. Para realizar la prueba de funcionamiento debe instanciar 3 objetos mensaje1, mensaje2 y mensaje3. Para mensaje1 constrúyalo con un saldo de 100 colones.  Construya mensaje2 con 50 y mensaje3 con 300. (3 pts.)\r\n7.\tLlame al método toString() para cada uno de los objetos y despliegue la salida en la consola (3 pts.)\r\n8.\tDebe llamar al método rebajarMensaje(String) y desplegar el retorno en pantalla con los siguientes valores para cada objeto: (3 pts.)\r\nMensaje1: Hola\r\nMensaje2: Hola como vas, necesito que me facilites un buen manual de JAVA 1.6\r\nMensaje3: Gran PrOmOCIon de Libros Java 1.6, informes al 555-55-55 o a info@ventas.com.",
+      "thread": "112/"
+    },
+    {
+      "author": "Álvaro Lázaro",
+      "date": "2013-05-19",
+      "body": "Tienes razón, lo corrijo.\r\n\r\nGracias",
+      "thread": "113.00/"
+    },
+    {
+      "author": "Anónimo",
+      "date": "2013-05-18",
+      "body": "Hola tienes un error en el siguiente ejemplo:\r\nString colores = \"rojo,amarillo,verde,azul,morado,marrón\";\r\n \r\nint inicio = colores.indexOf(\",\");\r\nint fin = colores.indexOf(\",\", inicio + 1);\r\n \r\nSystem.out.println(colores.substring(inicio + 1, fin));\r\nSystem.out.println(colores.substring(inicio));\r\n \r\nla última frase debería ser \r\nSystem.out.println(colores.substring(inicio+1));",
+      "thread": "113/"
+    },
+    {
+      "author": "Anónimo",
+      "date": "2013-10-15",
+      "body": "Desearia bajar este material porque me parece interesante",
+      "thread": "114/"
+    },
+    {
+      "author": "wen",
+      "date": "2013-12-28",
+      "body": "Hola, tengo una gran duda :\r\n\r\nhice el split en una cadena, \r\nString filas=\"dd,dd,dd,123\";\r\n data=filas.split(\",\");\r\n\r\nal usar \r\n\r\ndata[3] me marca un error de number exception \r\n\r\nno puedo convertirlo a entero me marca ese nmber exception\r\n\r\nString km=data[3];\r\nint testnum=Integer.parseInt(test);  <---- number exception\r\n\r\nque tengo que hacer ayuda",
+      "thread": "115/"
+    },
+    {
+      "author": "Diego",
+      "date": "2014-12-05",
+      "body": "Una consulta en un archivo txt tengo una lista con 10 nombre de usuarios con su respectiva contraseña \r\n\r\nEn el programa debo preguntarle el nombre de usuario y la contraseña  y comparar esos datos con con el archivo txt;",
+      "thread": "116/"
+    },
+    {
+      "author": "rogher5491@",
+      "date": "2015-04-26",
+      "body": "hola buenas noches !! \r\ndisculpen alguien podria apoyarme para lograr leer cada una de las palabras de una cadena de texto. \r\npara poder compararlas. \r\npor ejemplo: \r\nString [] palabras;\r\n    palabras= texto.split(\" \");\r\n    JOptionPane.showMessageDialog(null,\"el texto contiene \"+palabras.length+\" palabras\");\r\n\r\nestas lineas de codigo las hice para contar el numero de palabras que contenia la cadena, pero necesito ahora tomar cada una de esas palabras para compararlas y ver si son palindromas de manera individual. \r\nGracias espero puedan apoyarme!",
+      "thread": "117/"
+    },
+    {
+      "author": "isaac",
+      "date": "2015-09-07",
+      "body": "hola, necesito ayuda para en buscar una caracter dentro de una cadena de caracteres, de tal forma que diga que si ese caracter este en la cadena mande imprimir \"el caracter se esta en el texto\" pero con JOptionPane en Java porfavor si alguien sabe que me pueda mandar un mensaje a mi correo",
+      "thread": "118/"
+    },
+    {
+      "author": "Albertano",
+      "date": "2015-09-12",
+      "body": "hola me pueden ayudar con un programita.... tengo una duda como le puedo a ser para que cada letra del abecedario tenga el valor 1 2 3 4 5... etc y que cuando introduzca por ejemplo abc  las sume osea asi a=1 b=2 c=3 d=4 entonces abcd = 10",
+      "thread": "119/"
+    },
+    {
+      "author": "Cuellardiazj",
+      "date": "2016-07-14",
+      "body": "Hola, necesito saber como puedo extraer los ultimos dos caracteres de String ingresado por el usurio, supongamos una direccion que el da y necesito solo los dos ultimos dos caracteres de esa direccion para usarla en un codigo...\r\n\r\nSasludos!",
+      "thread": "11a/"
+    },
+    {
+      "author": "luis xavier hernandez carpintero",
+      "date": "2016-09-05",
+      "body": "hola, una pregunta:  como puedo aplicar tokenizer o split para dividir una cadena que se encuentra delimitada por palabras en vez de caracteres?",
+      "thread": "11b/"
+    },
+    {
+      "author": "orellana",
+      "date": "2017-10-17",
+      "body": "Hola mucho gusto una pregunta quería ver si me podrían ayudar estoy leyendo un txt pero necesito guardar los símbolos o caracteres después de una palabra que termina en dos puntos (:) por ejemplo\r\nSímbolo: 0,1\r\nEstados: q1,q2,q3\r\nEstado inicial:q1 \r\nGracias espero me ayuden",
+      "thread": "11c/"
+    }
+  ],
+  "invitaciones-google-wave-!aaaay-que-me-lo-quitan-las-manos": [
+    {
+      "author": "admin",
+      "date": "2009-11-27",
+      "body": "Primer valiente!! la invitación está en camino!",
+      "thread": "01.00/"
+    },
+    {
+      "author": "luis",
+      "date": "2009-11-26",
+      "body": "Voy a decidirme a probarlo...\r\n\r\nGracias!",
+      "thread": "01/"
+    },
+    {
+      "author": "José Juan Escudero",
+      "date": "2009-11-27",
+      "body": "Probemos a ver si realmente es interesante",
+      "thread": "03/"
+    },
+    {
+      "author": "luis",
+      "date": "2009-11-28",
+      "body": "Hola, estoy interesado en vuestra invitación, mil gracias!!!",
+      "thread": "04/"
+    },
+    {
+      "author": "Anónimo",
+      "date": "2009-12-01",
+      "body": "Quiero una invitacion",
+      "thread": "05/"
+    },
+    {
+      "author": "Anónimo",
+      "date": "2009-12-01",
+      "body": "quiero unaa!\r\n\r\n-- Editado: No es necesario poner el correo en el cuerpo del mensaje, simplemente hay que ponerlo en el campo correspondiente.",
+      "thread": "06/"
+    },
+    {
+      "author": "admin",
+      "date": "2010-01-14",
+      "body": "Quedan 22 invitaciónes más, Google ha vuelto a repartir!\r\n\r\nEspero que te guste!",
+      "thread": "07.00/"
+    },
+    {
+      "author": "Yuni",
+      "date": "2010-01-14",
+      "body": "io quiero una invitación... si aún te queda u_u, acias!.",
+      "thread": "07/"
+    },
+    {
+      "author": "Miguel Ángel López",
+      "date": "2010-02-08",
+      "body": "Por favor, enviarme alguna invitación... GRACIAS",
+      "thread": "08/"
+    },
+    {
+      "author": "Kozinero",
+      "date": "2010-02-08",
+      "body": "Por favor, mandarme alguna invitación si sois tan amables...",
+      "thread": "09/"
+    }
+  ],
+  "google-wave-invitations-come-and-get-one": [
+    {
+      "author": "ciat.houb",
+      "date": "2010-01-05",
+      "body": "Please give me one.",
+      "thread": "01/"
+    },
+    {
+      "author": "sm",
+      "date": "2010-01-05",
+      "body": "I'd like to have one invitation. Thanks",
+      "thread": "02/"
+    },
+    {
+      "author": "Carloshb31",
+      "date": "2010-01-06",
+      "body": "Por favor regalame una para probar esa herramienta.",
+      "thread": "03/"
+    },
+    {
+      "author": "Michel",
+      "date": "2010-02-03",
+      "body": "Por favor, si os quedan invitaciones, mandarme alguna.... GRACIAS",
+      "thread": "04/"
+    },
+    {
+      "author": "Juanda",
+      "date": "2010-02-23",
+      "body": "Hi!!! I want an invitation please???? thanks a lot! my mail is \r\nj*****(at)gmail.com\r\n\r\nPorfa!! sería genial tener una invitacion!!! gracias\r\n\r\n<strong>Edit:</strong> I have masked your mail.",
+      "thread": "05/"
+    },
+    {
+      "author": "Jorge Carvallo Smith",
+      "date": "2010-03-03",
+      "body": "Hola.\r\n\r\nMe encantaria contar con una invitacion\r\nLes queda alguna disponible aun?\r\n\r\nGracias.-",
+      "thread": "06/"
+    },
+    {
+      "author": "Carolina",
+      "date": "2010-03-03",
+      "body": "Seria genial si me pudieran enviar una invitacion.\r\n\r\nCarolina.-",
+      "thread": "07/"
+    },
+    {
+      "author": "Andrulo",
+      "date": "2010-03-08",
+      "body": "I'd like one very much pleasee :)",
+      "thread": "08/"
+    }
+  ],
+  "thinking-java-piensa-java-espanol": [
+    {
+      "author": "lamps",
+      "date": "2010-02-12",
+      "body": "genial, muchas gracias!",
+      "thread": "01/"
+    },
+    {
+      "author": "Victor Manuel",
+      "date": "2010-03-25",
+      "body": "Excelente libro muchas gracias por el aporte!",
+      "thread": "02/"
+    },
+    {
+      "author": "Juan Ignacio",
+      "date": "2010-04-22",
+      "body": "Espectacular. Ya nomas lo imprimo y lo leo :)",
+      "thread": "03/"
+    },
+    {
+      "author": "Anónimo",
+      "date": "2011-06-07",
+      "body": "Gracias deseo recibir el lin¡bro tambien estoy muy iteresado :D",
+      "thread": "04/"
+    },
+    {
+      "author": "EL MICO",
+      "date": "2011-09-27",
+      "body": "muchas gracias :)",
+      "thread": "05/"
+    },
+    {
+      "author": "Fany",
+      "date": "2011-10-03",
+      "body": "Muchísimas gracias por el aporte, me ayudará increiblemente\r\n\r\nUn saludo!",
+      "thread": "06/"
+    },
+    {
+      "author": "Anónimo",
+      "date": "2012-03-29",
+      "body": "Estoy buscando este libro en formato ePUB! Algún mirror? Megaupload ya no existe :(",
+      "thread": "07/"
+    }
+  ],
+  "escribe-tu-primer-programa-java": [
+    {
+      "author": "admin",
+      "date": "2010-02-25",
+      "body": "Estimado visitante:\r\n\r\nAnte todo darte las gracias por la visita y por comentar, que es algo que muchos no se atreven a hacer.\r\n\r\nContestando a tu pregunta, se me ha ocurrido que podrías utilizar un framework llamado Grails. Es un sistema que te permite generar aplicaciones web de manera sencilla y rápida. De todas formas te recomendaría no empezar la casa por el tejado, todo proceso requiere un aprendizaje y no hay muchos lenguajes que te permitan escribir un programa de gestión sin haberle echado unas cuantas horas.\r\n\r\nDespués de esta recomendación, acompaño un enlace a un tutorial que he encontrado por la red. Es realmente sencillo y verás como en pocos pasos conseguirás tener algo que funcione.\r\n\r\n",
+      "thread": "01.00/"
+    },
+    {
+      "author": "Muy bueno",
+      "date": "2010-02-25",
+      "body": "Para los que somos novatos en Java, ¿podias poner alguna iniciación de un programa básico de gestión, en el que se contemplen unas altas, bajas, y lo típico en estos casos?\r\nO si sabeis alguna dirección donde pueda encontrar algo muy facilito al respecto para torpes.\r\nGRACIAS POR TODO.",
+      "thread": "01/"
+    },
+    {
+      "author": "admin",
+      "date": "2010-12-29",
+      "body": "Sí que es posible. Puedes utilizar Exe4J. De todas formas te recomiendo que eches un vistazo a este blog donde explican bastante en profundidad las ventajas e inconvenientes de crear un .exe \r\n\r\nPor cierto, está en inglés.",
+      "thread": "02.00/"
+    },
+    {
+      "author": "RomanceMint",
+      "date": "2010-12-29",
+      "body": "Comenze hace poco con Java y es un lenguaje muy interesante.\r\n\r\n¿Es posible compilarlo a EXE?",
+      "thread": "02/"
+    },
+    {
+      "author": "admin",
+      "date": "2011-04-23",
+      "body": "<p>\r\n\tMuchas gracias por tu apoyo.</p>\r\n<p>\r\n\tHasta donde yo sé, puedes programar en Java y vender tus programas sin necesidad de pagar ninguna licencia. De todas formas, deberías consultar con un abogado especializado si necesitas más información.</p>\r\n<p>\r\n\tUn saludo para Mexico.</p>",
+      "thread": "03.00/"
+    },
+    {
+      "author": "Luis E.(afastos)",
+      "date": "2011-04-21",
+      "body": "Saludos desde Mexico!!, comienzo felicitando al(os) creadores del sitio esta muy bueno y  sobre todo practico llevo aprox 1 mes metido en java y aqui he encontrado verdaderas maravillas se agradece que alguien se tome el tiempo para escribir y compratir lo que sabe.\r\n\r\nAhora sigo con mi duda ,¿ java es libre? la razon de mi pregunta deriva en la siguiente explicacion. Hace un tiempo programe un sistema no muy grande pero que me llevo unos 5 meses terminarlo en delphi, se uso y cumplio con lo que debia, ahora parece que las licencias del trabajo han caducado o algo asi me han dicho desde la administracion(gubernamental por cierto), y parece que no hay presupuesto para comprar mas licencias( los mas seguro es que se fue en carros nuevos o viajes los altos politicos ;-(  ) y a los que desarrollamos aplicaciones nos han pedido desarrollar de nuevo las aplicaciones en software libre, para algunas cuestiones se decidio realizar aplicaciones en php y para otras aplicaciones de escritorio java pero entonces surgio esa inquietud es ¿JAVA libre, que tan libre es y la ultima en caso de ser necesario alguien sabe el costo de las licencias para desarrollar en java?\r\n\r\nsin mas agradesco y perdon por tanta palabreria",
+      "thread": "03/"
+    }
+  ],
+  "spotify-y-musica-para-programacion-hardcore": [
+    {
+      "author": "musa",
+      "date": "2010-04-08",
+      "body": "el spotify es el sitio donde mejor lo paso",
+      "thread": "01/"
+    },
+    {
+      "author": "admin",
+      "date": "2010-05-04",
+      "body": "<p>\r\n\tYa está enviada.</p>\r\n<p>\r\n\tUn saludo.</p>",
+      "thread": "02.00/"
+    },
+    {
+      "author": "marcos",
+      "date": "2010-05-04",
+      "body": "Me podeis pasar una invitación?? por fa. Me gustaria disfrutar de esta aplicacion. My e-mail es este: <strong>Editado por admin</strong>  gracias por ayudarme. Ya se que es mucho pedir, pues no me conoceis de nada.",
+      "thread": "02/"
+    },
+    {
+      "author": "Anónimo",
+      "date": "2010-06-07",
+      "body": "Wenas a mi ambn me gustaria disponer de sta aplicacion tan fantastica y me gustaria pediros tambn un codigo ya que lo llevo buskando muxo tempo y nadie m elo puede facilitar..... seria muii grande de vuestra parte ke me lo facilitaraiis gracias...",
+      "thread": "03/"
+    },
+    {
+      "author": "admin",
+      "date": "2010-11-10",
+      "body": "¡¡Que lo disfrutes!!",
+      "thread": "05.00/"
+    },
+    {
+      "author": "alejandro",
+      "date": "2010-11-10",
+      "body": "Podéis mandarme una invitación para poder disfrutar de esta aplicación, gracias.",
+      "thread": "05/"
+    }
+  ],
+  "utilizacion-basica-arrays-arraylist-y-vector-conversion-arrays": [
+    {
+      "author": "admin",
+      "date": "2010-04-12",
+      "body": "Gracias Nuria!! ahora lo corrijo. Lo puse para ver si alguien se daba cuenta, jeje ;)\r\n\r\nUn saludo!",
+      "thread": "01.00/"
+    },
+    {
+      "author": "Nuria",
+      "date": "2010-04-12",
+      "body": "Hola!!\r\nMuchas gracias por la info!! sólo decirte que las colecciones genéricas se introdujeron en la versión 1.5 de java.\r\nUn saludo,\r\nNuria",
+      "thread": "01/"
+    },
+    {
+      "author": "Pere",
+      "date": "2012-07-08",
+      "body": "tengo un problemilla con el que creo que me podeis ayudar. tengo un random y quiero asignarlo a un array, pero no lo consigo. Alguna idea?\r\n\r\n\r\n\r\npackage feedback;\r\nimport java.util.HashSet;\r\n/**\r\n *\r\n * @author Pere\r\n */\r\npublic class primitiva {\r\n\r\n    public static void main(String args[]) {\r\n         HashSet t=new HashSet();\r\n        \r\n         \r\n    \r\n while (t.size()<9) {\r\n  Integer al=new Integer(10 + new java.util.Random().nextInt(91));\r\n  t.add(al);\r\n  }\r\n\r\n java.util.List lista=new java.util.ArrayList(t);\r\n java.util.Collections.sort(lista);\r\n\r\n  // Se muestran los resultados\r\n  java.util.Iterator it=lista.iterator();\r\n  while (it.hasNext()) {\r\n   System.out.println((Integer)it.next());\r\n    }\r\n  \r\nString []strArray = new String[9];\r\nListArray.toArray(strArray);\r\n  \r\n  \r\n  \r\n }\r\n}",
+      "thread": "02/"
+    }
+  ],
+  "curiosidades-java-optimizacion-strings-ii": [
+    {
+      "author": "Anónimo",
+      "date": "2011-07-28",
+      "body": "Me parece que tienes un fallo, el long debería ir en la primera linea que usas la variable tiempo:\r\n\r\nString s = \"\";\r\n<strong>long tiempo = System.currentTimeMillis();</strong>\r\nfor (int i = 0; i < REPETICIONES; i++) {\r\n\ts += \"a\";\r\n}\r\ntiempo = System.currentTimeMillis() - tiempo;\r\nSystem.out.println(\"String ha tardado: \" + tiempo + \" milisegundos\");\r\n \r\nStringBuffer s2 = new StringBuffer();\r\n<strong>tiempo = System.currentTimeMillis();</strong>",
+      "thread": "01/"
+    },
+    {
+      "author": "Carlos Desmaras",
+      "date": "2011-08-09",
+      "body": "Estimado Admin:\r\n\r\nTu artículo es excelente. Ahora... un modesto aporte para resolver un problema: en el programa, la variable \"tiempo\" debe estar definida antes de ser usada, o sino da error.  Si no soy claro, hacémelo saber. Un abrazo y muchas gracias por tu artículo, ya que es esclarecedor. Carlos Desmaras.",
+      "thread": "02/"
+    },
+    {
+      "author": "admin",
+      "date": "2011-08-10",
+      "body": "Gracias a los dos. Lo corrijo ahora mismo.",
+      "thread": "03/"
+    },
+    {
+      "author": "Carlos Desmaras",
+      "date": "2011-08-13",
+      "body": "Excelente y esclarecedor. Un abrazo desde Argentina.",
+      "thread": "04/"
+    },
+    {
+      "author": "María José",
+      "date": "2011-11-29",
+      "body": "Un ejemplo muy eficiente. \r\n\r\nMuchas gracias por tu tiempo.",
+      "thread": "05/"
+    },
+    {
+      "author": "jar",
+      "date": "2012-10-28",
+      "body": "buen ejercicio, saludos",
+      "thread": "06/"
+    }
+  ],
+  "como-lo-hago": [
+    {
+      "author": "admin",
+      "date": "2010-06-20",
+      "body": "<p>\r\n\t&iquest;Sabes hacer conexiones a bases de datos? &iquest;En qué punto te pierdes?</p>",
+      "thread": "01/"
+    },
+    {
+      "author": "marlon0224",
+      "date": "2010-06-24",
+      "body": "si se hacer conxiones a base de datos pero no se como llenar los datos de una tabla en un jcombobox",
+      "thread": "02/"
+    },
+    {
+      "author": "admin",
+      "date": "2010-06-29",
+      "body": "<blockcode lang=\"java\">\r\nimport java.awt.Dimension;\r\nimport java.sql.Connection;\r\nimport java.sql.DriverManager;\r\nimport java.sql.PreparedStatement;\r\nimport java.sql.ResultSet;\r\nimport java.sql.SQLException;\r\nimport java.util.ArrayList;\r\n\r\nimport javax.swing.JComboBox;\r\nimport javax.swing.JFrame;\r\n\r\n\r\npublic class Ventana extends JFrame {\r\n\r\n\tprivate static final long serialVersionUID = -5502761975394024380L;\r\n\t\r\n\tpublic static void main(String[] args) {\r\n\t\tJComboBox jc = null;\r\n\t\t\r\n\t\ttry {\r\n            Class.forName(\"com.mysql.jdbc.Driver\");\r\n\t\t\tConnection c = DriverManager.getConnection(\"jdbc:mysql://localhost/mysql\", \"user\", \"password\");\r\n\t\t\tPreparedStatement ps = c.prepareStatement(\"select * from user\");\r\n\t\t\tResultSet rs = ps.executeQuery();\r\n\t\t\t\r\n\t\t\tArrayList<String> resultados = new ArrayList<String>();\r\n\t\t\t\r\n\t\t\twhile (rs.next()) {\r\n\t\t\t\tresultados.add(rs.getString(\"user\"));\r\n\t\t\t}\r\n\t\t\t\r\n\t\t\tjc = new JComboBox(resultados.toArray());\r\n\t\t\t\r\n\t\t} catch (SQLException e) {\r\n\t\t\te.printStackTrace();\r\n\t\t} catch (ClassNotFoundException e) {\r\n\t\t\te.printStackTrace();\r\n\t\t}\r\n\t\t\r\n\t\tVentana v = new Ventana();\r\n\t\tv.setSize(new Dimension(200, 100));\r\n\t\tv.add(jc);\r\n\t\tv.setDefaultCloseOperation(EXIT_ON_CLOSE);\r\n\t\tv.setVisible(true);\r\n\t}\r\n\r\n}\r\n</blockcode>",
+      "thread": "03/"
+    },
+    {
+      "author": "marlon0224",
+      "date": "2010-07-06",
+      "body": "hola bueno te agradesco por el codigo enviado me sirvio de mucho pero ahora quiero saber como usar la interface entitymanager por que cuando quiero importa el paquete no figura o a lo mejor sabes como hacer un select el cual me ayude a llamar a  este procedure  y a su ves ponerlo en un Jtable \r\n\r\nCREATE PROCEDURE LISTARMENAJE\r\nAS\r\nSELECT M.COD_MENAJE AS CODIGO,M.NOM_MENAJE AS DESCRIPCION,M.CANTIDAD AS CANTIDAD,\r\nU.UNI_DESCRIP AS UNIDAD,M.FE_INGRESO AS FE_REGISTRO,STOCK AS 'STOCK', M.MARCA  AS MARCA\r\nFROM MENAJE M INNER JOIN UNIDAD U\r\nON M.COD_UNIDAD=U.COD_UNIDAD\r\nGO",
+      "thread": "04/"
+    }
+  ],
+  "iniciacion-java-orientacion-objetos-ii": [
+    {
+      "author": "Juan Carlos Moreno",
+      "date": "2010-06-30",
+      "body": "ok Gracias!!",
+      "thread": "01.00.00/"
+    },
+    {
+      "author": "admin",
+      "date": "2010-06-30",
+      "body": "Aquí tienes un post sobre arrays, ArrayList y Vector, que son tipos de listados. ",
+      "thread": "01.00/"
+    },
+    {
+      "author": "Juan Carlos Moreno",
+      "date": "2010-06-30",
+      "body": "Estan muy buenos tus post !!\r\npero pues quiciera un poco mas de informacion acerca de como manejar listados ..\r\nGracias",
+      "thread": "01/"
+    }
+  ],
+  "problema-jsp": [
+    {
+      "author": "admin",
+      "date": "2010-12-13",
+      "body": "Es posible que el problema esté en el lado del Web Service. Lo más seguro es que no esté devolviendo nada. ¿Has probado a pasarle el debugger?",
+      "thread": "01.00.00/"
+    },
+    {
+      "author": "Anónimo",
+      "date": "2010-12-13",
+      "body": "Muchas gracias!!\r\n\r\nHabía probado a imprimirla peror staba poniendolo mal. Ahora si que me muestra el siguiente error:\r\n\r\n; nested exception is: \r\norg.xml.sax.SAXParseException: Premature end of file.\r\n\r\nAún no se a que se puede deber, ¿alguna idea? Seguire investigando xD. Muchisimas gracias por la respuesta!",
+      "thread": "01.00/"
+    },
+    {
+      "author": "admin",
+      "date": "2010-12-12",
+      "body": "Por lo que veo, el código parece correcto, pero por si acaso deberías mostrar la posible excepción que te lance.\r\n\r\nPrueba a cambiar esto:\r\n<code lang=\"java\">\r\ncatch (Exception ex) {\r\n    out.print(ex.getStackTrace());\r\n}\r\n</code>",
+      "thread": "01/"
+    },
+    {
+      "author": "Laura",
+      "date": "2010-12-20",
+      "body": "El error está en esta linea:\r\n\r\nVector<Descripcion> ret = (Vector<Descripcion>) call.invoke (new Object [] {sql}); \r\n\r\nsupongo que el problema está al devolver el objeto de mi clase propia Descripcion, el método del servicio web al que estoy llamando es el siguiente:\r\n\r\npublic Vector<Descripcion> obtenerObjetivosVector(String sql) throws Exception\r\n{\r\nthis.Conectar();\r\n\r\nStatement stmt;\r\nResultSet res = null;\r\n\r\nString [] columnas;\r\nVector<Descripcion> resultados = new Vector<Descripcion>();\r\n\r\ntry\r\n{\r\nstmt = conn.createStatement();\r\n\r\nres = stmt.executeQuery(sql);\r\n\r\n\r\nwhile(res.next())\r\n{\r\nDescripcion desc = new Descripcion();\r\nString [] columnas= desc.getColumnas();\r\n\r\nString dato0 = res.getString(columnas[0]);\r\ndesc.setId(dato0);\r\nString dato1 = res.getString(columnas[1]);\r\ndesc.setCurso(dato1);\r\nString dato2 = res.getString(columnas[2]);\r\ndesc.setCreditos(dato2);\r\nString dato3 = res.getString(columnas[3]);\r\ndesc.setSemestre(dato3);\r\nString dato4 = res.getString(columnas[4]);\r\ndesc.setHorasSemana(dato4);\r\nString dato5 = res.getString(columnas[5]);\r\ndesc.setHorario(dato5);\r\nString dato6 = res.getString(columnas[6]);\r\ndesc.setGrupo(dato6);\r\nString dato7 = res.getString(columnas[7]);\r\ndesc.setAulaT(dato7);\r\nString dato8 = res.getString(columnas[8]);\r\ndesc.setAulaP(dato8);\r\nString dato9 = res.getString(columnas[9]);\r\ndesc.setProfesores(dato9);\r\n\r\nresultados.add(desc);\r\n\r\n}\r\n\r\n\r\nres.close();\r\nstmt.close();\r\n}\r\ncatch (SQLException e)\r\n{\r\n// TODO Auto-generated catch block\r\n}\r\n\r\nthis.Desconectar();\r\n\r\nreturn resultados;\r\n\r\n\r\n\r\n}\r\n\r\n¿Estoy comentiendo algun error al hacer el call.invoke para este tipo de datos?¿Cómo se puede hacer para una clase propia?\r\n\r\nGracias nuevamente",
+      "thread": "02/"
+    }
+  ],
+  "compilando-con-java": [
+    {
+      "author": "admin",
+      "date": "2010-12-29",
+      "body": "Ya está cambiado. Gracias por el aviso. Por algún motivo desapareció la etiqueta <code>",
+      "thread": "01.00/"
+    },
+    {
+      "author": "RomanceMint_",
+      "date": "2010-12-29",
+      "body": "Seria apropiado que coloquen una estiqueta especial o algo,\r\n\r\n[code]\r\npublic class Script {\r\n    public static void main(String[] args) {\r\n        System.out.println(\"Script\");\r\n    }\r\n}\r\n[/code]\r\n\r\nCompilar; <b>javac Script.java</b>\r\nEjecutar: <v>java Script</b>",
+      "thread": "01/"
+    }
+  ],
+  "curiosidades-java-optimizacion-strings-i": [
+    {
+      "author": "RomanceMint",
+      "date": "2010-12-29",
+      "body": "Muy bueno,yo la pregunta la acerte.\r\n\r\nHace tiempo estube leyendo algo de C,lo cual no me gusto porque no me manejo muy bien con la memoria.\r\n\r\nPor algo estoy estudiando JAVA, ¿No? jaja\r\n\r\nLe veo con mucho futuro a Java.",
+      "thread": "01/"
+    }
+  ],
+  "clase-calendar": [
+    {
+      "author": "admin",
+      "date": "2011-01-16",
+      "body": "Con la información que das no me queda muy claro lo que quieres hacer, pero lo primero que se me viene a la cabeza es que deberías utilizar la clase Date para almacenar la fecha de comienzo. La clase Calendar es muy útil para hacer cálculos con fechas, pero no para almacenarlas.\r\n\r\nSi das algún detalle más intentaré darte una solución mejor.\r\n\r\nGracias por participar en Java-Spain.",
+      "thread": "01/"
+    }
+  ],
+  "foros-abiertos-todo-el-mundo": [
+    {
+      "author": "Romel",
+      "date": "2011-02-26",
+      "body": "Buenas \r\n\r\nSoy nuevo en el foro y tengo un problema que me gustaria que me ayudarais a resolver...\r\n\r\nSoy estudiante de prgramación y tengo que hacer un ejercicio para mi un tanto dificil y tengo 4 dias para ahcerlo y no se como cogerlo...\r\n\r\nTe expongo el ejercicion por si me puedes echar una mano:\r\n\r\n\r\ntengo que hacer un sistema de seguridad basado en sonidos. El administrador almacenará una secuencia combinación de 5  sonidos que deberan reproducir los que quieran entrar.\r\n\r\nPara ello, la interfaz deberá tener un \"login de administrador\", de modo que se introduzca la clave de administrador para poder grabar nueva secuencia de seguridad. Las secuencias pueden tener de 5 a 10 sonidos.\r\ncuando se termine de grabar se reproducira completa como medida de comprobación.\r\n\r\nPosteriormente, el software mostrará 5 botones, cada uno de ellos asociado a un sonido, y si se reproduce la secuencia en el orden correcto, de mostrar un mensaje emergente de \"acceso autorizado\"(con fondo verda). En caso contrario mostrara un mensaje emergente Acceso denegado\"(con fondo rojo).\r\n\r\nEn cualquiera de los casos, tanto al grabar la seceuncia como al introducirla, se debe poder cancelar el proceso y reiniciar la secuencia, para prevenir posibles errores. Tambien debe escucharse mientras se pulsa cada botón para confirmar la secuencia.\r\n\r\nLas secuencias se almacenaran en una BBDD Postgre en el servidor con el fin de que se tenga un historico de las secuencias introducidas y no permita repetir alguna que se haya introducido antes.\r\n\r\nesto es un ejercicio de exa,em y teniamos 1.30 horas por favor ayudarme.",
+      "thread": "01/"
+    }
+  ],
+  "formateando-numeros-numberformat": [
+    {
+      "author": "admin",
+      "date": "2011-05-15",
+      "body": "<p>Sería tan sencillo como definir varias instancias de NumberFormat, cada una con su locale correspondiente, y entonces imprimir la cadena resultante de concatenar todas las llamadas al método format de cada instancia.</p>\r\n<p>Algo así:<br />\r\n<code lang=\"java\">NumberFormat nf1 = NumberFormat.getCurrencyInstance(Locale.ITALY);\r\nNumberFormat nf2 = NumberFormat.getCurrencyInstance(Locale.JAPAN);\r\nSystem.out.println(nf1.format(123123) + \" = \" + nf2.format(123123 * 115.32));\r\n</code></p>",
+      "thread": "01.00/"
+    },
+    {
+      "author": "ales",
+      "date": "2011-05-15",
+      "body": "bien amigo gracias por el aporte una duda tendo, digamos que yo quiro mostrar una traduccion de monedas a diferentes paices como lo aria",
+      "thread": "01/"
+    },
+    {
+      "author": "Elmer",
+      "date": "2012-04-27",
+      "body": "Muy bueno! Ahora, una consulta... Si además de agregar el formato local, quiero especificar la cantidad de dígitos... Cómo podría hacer?",
+      "thread": "02/"
+    },
+    {
+      "author": "Elmer",
+      "date": "2012-04-27",
+      "body": "Me refiero, a cantidad de dígitos decimales...\r\nSaludos!",
+      "thread": "03/"
+    },
+    {
+      "author": "Gabriel Hernandez",
+      "date": "2017-02-02",
+      "body": "Hola amigo tengo problemas con la rutina de validacion de numero de telefono de google me da error el getInstance(); no consigo que me lo acepte y lo coloca en rojo. Error can not find symbol getInstance()...........\r\nTengo cargadas todas estas librerias \r\n\r\nimport com.google.i18n.phonenumbers.PhoneNumberUtil.PhoneNumberType;\r\n import com.google.i18n.phonenumbers.Phonenumber;\r\n import com.google.i18n.phonenumbers.NumberParseException;\r\n import com.google.i18n.phonenumbers.Phonemetadata;\r\n import com.google.i18n.phonenumbers.AlternateFormatsCountryCodeSet;\r\n import com.google.i18n.phonenumbers.*;\r\nimport com.google.i18n.phonenumbers.Phonenumber.PhoneNumber;\r\n\r\npublic boolean isMobileNumberValid(String phoneNumber)\r\n    {\r\n        boolean isValid = false;\r\n        // Use the libphonenumber library to validate Number\r\n        PhoneNumberUtil phoneUtil = PhoneNumberUtil.getInstance();\r\n        Phonenumber.PhoneNumber swissNumberProto =null ;\r\n        try {\r\n            swissNumberProto = phoneUtil.parse(phoneNumber, \"CH\");\r\n        } catch (NumberParseException e) {\r\n            System.err.println(\"NumberParseException was thrown: \" + e.toString());\r\n        }\r\n\r\n        if(phoneUtil.isValidNumber(swissNumberProto))\r\n        {\r\n            isValid = true;\r\n        }",
+      "thread": "04/"
+    }
+  ],
+  "java-arboles": [
+    {
+      "author": "Anónimo",
+      "date": "2011-05-24",
+      "body": "espero me puedan ayudar con el tema de arboles en java",
+      "thread": "01/"
+    },
+    {
+      "author": "anonimo",
+      "date": "2011-11-05",
+      "body": "yo te recomiendo que busques en toda la red",
+      "thread": "02/"
+    }
+  ],
+  "obtener-un-numero-desde-una-cadena-texto": [
+    {
+      "author": "Anónimo",
+      "date": "2011-06-26",
+      "body": "donde hago una pregunta para que me ayuden con una duda de jcombobox?",
+      "thread": "01/"
+    },
+    {
+      "author": "jar",
+      "date": "2012-10-28",
+      "body": "en el scrip, donde se muestra las transformaciones ? \r\nint i = 0;\r\nlong l = 0;\r\n \r\nString s = \"100000\";\r\n \r\ntry {\r\n \r\n    // Convertimos s en un entero\r\n    i = Integer.parseInt(s);\r\n \r\n    // Convertimos s en un long\r\n    l = Long.parseLong(s);\r\n \r\n} catch(NumberFormatException nfe) {\r\n \r\n    System.err.println(\"La cadena \" + s + \" no es un número válido\");\r\n    nfe.printStackTrace();\r\n \r\n}",
+      "thread": "02/"
+    },
+    {
+      "author": "Anónimo",
+      "date": "2015-04-22",
+      "body": "QUE PASA SI TENGO ESTE TEXTO EN JAVA.\r\n\"20 DIAS\" COMO SACO LA PARTE ENTERA\r\nNO PUEDO HACERLO CON SUBSTRING Y LUEGO PARSEARLO POR QUE LO VOY A USAR PARA DIFERENTES TIPO DE TEXTO COMO \"2 AÑOS\"  ETC SI ALGUIEN SABE ESPERO SU COMENTARIO.",
+      "thread": "03/"
+    }
+  ],
+  "traductor-libre-hecho-java-swing": [
+    {
+      "author": "aisis",
+      "date": "2011-09-07",
+      "body": "Interesante y muy útil el traductor, se parece bastante a Babylon, con la diferencia q este es gratis.\r\n\r\nPor otro lado, alguien sabe cómo hacer aplicaciones con ese look & feel en Swing???  si pueden a ver si indican algún url con información al respecto.... he estado buscando y solo encuentro cosas triviales",
+      "thread": "01/"
+    },
+    {
+      "author": "aisis",
+      "date": "2011-11-30",
+      "body": "Veo que actualizaron la versión y ahora es la 2.0 que soporta varios idiomas\r\n\r\n",
+      "thread": "02/"
+    }
+  ],
+  "menu-dinamico": [
+    {
+      "author": "gaedcu",
+      "date": "2011-10-18",
+      "body": "Lo he logrado con el método de la reflexión, de la siguiente forma:\r\n\r\nsi selecciono la opción azul dentro de colores:\r\n\r\nmi menu\r\n   colores\r\n        azul\r\n        rojo\r\n\r\n\r\n//evento de click en menú tree\r\nvoid doMouseClicked(MouseEvent me) {\r\n\tTreePath tp = tree.getPathForLocation(me.getX(), me.getY()); \r\n\topcion = (tp.getLastPathComponent()).toString(); //llevo a string la opcion seleccionada en el jtree (azul)\r\n\topcion1 = (tp.getParentPath()).toString(); //llevo la ruta donde esta mi opcion dentro del jtree (mimenu, colores)\r\n\tint tam = (opcion1.length())-1;\r\n\tarea = opcion1.substring(6,tam);// la recorto para que me muestre solo el nodo de la opcion (colores)\r\n\t   \t   \t\r\n\t   \t\tif (tp != null){\r\n\t   \t\t\ttry{\r\n\t   \t\t\t   \tClass c = Class.forName(area+\".\"+opcion); //crea clase con el nombre completo que elegi (colores.azul, pues mi clase jpanel azul la tengo dentro del package colores)\r\n\t   \t\t\t   \tObject panela = c.newInstance(); crea una nueva instancia\r\n\t   \t\t\t   \ttab_contenido.addTab(opcion, null, (Component) panela, opcion+\" en \"+area); //mi panel se mostrara en un jtabbedpane, así que adiciono un nuevo tab pero como componente.\r\n\t   \t\t\t   \t\r\n\t   \t\t\t}\r\n\t\t    \tcatch(Exception e){\r\n\t\t    \t\tSystem.out.println(e.toString());\r\n\t\t    \t}\r\n\t   \t\t}\r\n\t   \t\telse{\r\n\t   \t\t\t\r\n\t\t    }\r\n\t}\r\n\r\nespero le sirva a alguien",
+      "thread": "01/"
+    },
+    {
+      "author": "gaedcu",
+      "date": "2011-10-18",
+      "body": "Tengo otra pregunta... Al darle click en mis opciones del menú jtree, me crea un nuevo tab dentro del Jabbedpane como ya mostré en la respuesta pasada. Si le doy click 5 veces a la opción azul, me creará 5 tabs de azul. Mi preguntita es como hacer para que solo muestre un solo tab por opcion del menú?. Osea, al darle click en azul me crea el tab de la opción azul, pero si le vuelvo a dar click, no me cree uno nuevo, y no cree mas tabs nuevos de los que ya hay activos.\r\n\r\nGracias por leerme y por ayudarme.",
+      "thread": "02/"
+    }
+  ],
+  "cotizador-servidores": [
+    {
+      "author": "silvita1904",
+      "date": "2011-12-01",
+      "body": "Por favor si alguien podría ayudarme con este tema, les dejo mi email: silviaccami@hotmail.com.\r\nMuchas gracias de antemano",
+      "thread": "01/"
+    }
+  ],
+  "cotizador-servidores-0": [
+    {
+      "author": "silvita1904",
+      "date": "2011-12-01",
+      "body": "Por favor, el que pueda ayudarme con este tema, comunicarse conmigo a mi correo: silviaccami@hotmail.com\r\nse los agradecere enormemente... ya que es de suma urgencia. Gracias.",
+      "thread": "01/"
+    }
+  ],
+  "pregunta-aqui-todo-lo-que-quieras-sobre-java": [
+    {
+      "author": "admin",
+      "date": "2012-01-31",
+      "body": "Tendrás que utilizar el método <pre lang=\"java\">String.matches()</pre> de la siguiente manera:\r\n<code lang=\"java\">\r\nif (b.matches(\".*\"+rs.getString(2)+\".*\")) {\r\n    ...\r\n    ...\r\n}\r\n</code>\r\n\r\nNo olvides poner el punto (.) antes del asterisco (*). En una expresión regular el punto es el carácter comodín y el asterisco indica que el elemento anterior se puede repetir de 0 a n veces. No hay que confundir las expresiones regulares con los caracteres comodín de la consola de Unix y similares.",
+      "thread": "01.00/"
+    },
+    {
+      "author": "edjavier1085",
+      "date": "2012-01-25",
+      "body": "Hola a todos y de antemano muchas gracias por su respuesta, estoy creando una aplicacion que busque cadenas similares y las muestre pero no logro el objetivo aqui les dejo el codigo, ojala me puedan ayudar.\r\n<code lang=\"java\">\r\n                while (rs.next()) {\r\n                    if (b.indexOf(\"*\"+rs.getString(2)+\"*\")) {\r\n                        jtxtNombre.setText((String) rs.getString(2));\r\n                        jtxtApellido.setText((String) rs.getString(3));\r\n\r\n                        this.activaBotones(true, true, true, false);\r\n                        encuentra = true;\r\n                        break;\r\n                    }\r\n                }\r\n</code>",
+      "thread": "01/"
+    },
+    {
+      "author": "juanan",
+      "date": "2012-11-15",
+      "body": "Hola soy nuevo en esto de Java.\r\n\r\ntengo una pregunta acerca de la clase RileReader y su metodo read()\r\n\r\nTengo el siguente codigo:\r\nFileReader input =new FileReader(\"artivoleer.txt\");\r\n\r\nchar[] buffer =new char[128];\r\nint charsbu;\r\n\r\ncharsbu=input.read(buffer);\r\n\r\nporque buffer se llena con el contendido del archivo),  buffer es el array que estamos enviado al método..... no lo devuelve el método\r\n¿No debería devolver el método un char[] array lleno en vez de un int)?",
+      "thread": "02/"
+    },
+    {
+      "author": "jmonk",
+      "date": "2013-01-11",
+      "body": "Me interesa conocer la opinión sobre los distintos entornos de programación orientados a Java. La verdad es que he de reconocer que siento inclinación por el UltraEdit y la consola de comandos para compilar -a la antigua usanza!- y aunque el depurador es algo tedioso de manejar a través de linea de comandos y me siento relativamente cómodo con esta forma de trabajar he de reconocer que no es del todo práctico y los IDE facilitan el trabajo. ¿Alguna recomendación argumentada sobre el IDE ideal?\r\n\r\nGracias por anticipado.\r\n\r\nUn saludo.",
+      "thread": "03/"
+    }
+  ],
+  "dropbox-2gb-almacenamiento-gratuito-online": [
+    {
+      "author": "Anónimo",
+      "date": "2012-04-09",
+      "body": "Tengo un móvil samsung monte con aplicaciones java.\r\nSaben si existe una versión de dropbpox  compatible ???\r\nmuchas gracias\r\nalejandro",
+      "thread": "01/"
+    }
+  ],
+  "programacion-para-moviles-manual-sencillo-j2me": [
+    {
+      "author": "Anónimo",
+      "date": "2012-08-22",
+      "body": "esta muy bueno,para documentarno para los que no sabemos esa tecnologia",
+      "thread": "01/"
+    }
+  ],
+  "bienvenido-java-spaincom": [
+    {
+      "author": "oscar geo valverth",
+      "date": "2012-11-13",
+      "body": "no sabria que decirte acerca de tu duda, pero talvez tu me puedes ayudar con esto q necesito te lo agradeceria::\r\n\r\nSe tiene el presente codigo que permite importar las clases Matcher, y Pattern, estas clases tienen una determinada funcion en el programa que permite validar que el texto ingresado sea una cuenta de correo electronico, segun tus conocimientos podrias indicar cual es la funcionalidad de Matcher y Pattern?\r\n \r\nimport java.util.regex.Matcher;\r\nimport java.util.regex.Pattern;\r\n\r\nPodrias indicar que funcion tiene el punto y el dos que estoy marcando en rojo dentro del patron que se definio en el programa para extraer cuentas de correo electronico?\r\n \r\nPattern limpiar = Pattern\r\n                .compile(\"([_A-Za-z0-9-]+(\\\\       \".\"(<--ESTE)         [_A-Za-z0-9-]+)*@[A-Za-z0-9]+(\\\\.[A-Za-z0-9]+)*(\\\\.[A-Za-z]{     \"2\"(<-- ESTE)     ,}))\");\r\n        Matcher buscar = limpiar.matcher(entrada);\r\nEl punto y el dos q esta entre comillas “.” (<--este) y “2” (<--este)",
+      "thread": "02.00/"
+    },
+    {
+      "author": "Encarna",
+      "date": "2012-09-03",
+      "body": "Hola:\r\n\r\nMi nombre es Encarna. Estoy trabajando con una aplicación J2eela cual está bastante avanzada.\r\nMi entorno de programación es eclipse, java 6 y mysql5.5.\r\nCuando cargo el fichero war original me obliga a cambiar el Dynamic web module 3 al 2.4 debido a que la versión de tomcat es la 5.5.\r\nAnteriormente me dicen que no hubo que cambiar nada en este sentido.\r\nHabría que hacer algún cambio en eclipse para que funcione dynamic web module 3 con tomcat 5.5?\r\n\r\nMuchísimas gracias y por supuesto puedo añadir los datos que necesitéis",
+      "thread": "02/"
+    },
+    {
+      "author": "Encarna",
+      "date": "2012-09-03",
+      "body": "Hola!\r\nEs  la primera vez que entro y estoy con un problema que no soy capaz de resolver.\r\nTrabajamos en una aplicación J2EE,con eclipse 2, java 6, web dynamic module 2.4, tomcat 6 y mysql 5.5. Utilizamos jasperreports, utilizando el iReport para diseñarlos. Todos funcionan correctamente menos uno, para el que no hemos dado con la solución.  Lo más curioso es que antes SI funcionaba y ahora no y no se han producido cambios en el código. Cuando lo ejecutamos el error en es este: \r\n\r\norg.apache.jasper.JasperException: getOutputStream() has already been called for this response\r\n\torg.apache.jasper.servlet.JspServletWrapper.handleJspException(JspServletWrapper.java:500)\r\n\torg.apache.jasper.servlet.JspServletWrapper.service(JspServletWrapper.java:407)\r\n\torg.apache.jasper.servlet.JspServlet.serviceJspFile(JspServlet.java:308)\r\n\torg.apache.jasper.servlet.JspServlet.service(JspServlet.java:259)\r\n\tjavax.servlet.http.HttpServlet.service(HttpServlet.java:729)\r\n\r\nY la consola informa:\r\n-error generando informe Unkown print order 0.\r\nLa llamada que realizamos para lanzar el report es:\r\n\tprivate void generarReporte(List info, InformeGestionFormBean gestionBean, HttpServletRequest request, HttpServletResponse response, String descripDispo) {\r\n\t\ttry {\r\n. . . \r\n\t\tInputStream is = null;\r\n\t\t\tString header = \"\";\r\n\t\t\tis = informeGestionAction.class.getClassLoader().getResourceAsStream(ruta + \"InformeCuadroGestion.jrxml\");\t\t\t\r\n\t\t\t\r\n\t\t\theader = \"attachment; filename=\\\"InformeCuadroGestion\";\r\n\r\n\t\t\tJRExporter exporter = null;\r\n\t\t\tJasperReport reporte = JasperCompileManager.compileReport(is);\t\t\t\r\n           \r\n\t\t\tJasperPrint jasperPrint;\r\n\t\t\t\r\n\t\t\tJRBeanCollectionDataSource datos = new JRBeanCollectionDataSource(info);\r\n\r\njasperPrint = JasperFillManager.fillReport(reporte, parametros, datos);\r\nEl fallo se produce en la llamada a .fillreport\r\nEl fichero xml del report es (omito cabeceras y demás):\r\n<field name=\"bloqueInforme1\" class=\"java.util.List\"/>\r\n<subreport  isUsingCache=\"true\">\r\n<reportElement\tx=\"0\"\ty=\"6\"\twidth=\"782\"height=\"10\" key=\"subreport-1\"positionType=\"Float\"/>\r\n<dataSourceExpression><![CDATA[new net.sf.jasperreports.engine.data.JRBeanCollectionDataSource($F{bloqueInforme1})]]></dataSourceExpression>\t\r\n<subreportExpression  class=\"java.lang.String\"><![CDATA[$P{SUBREPORT_DIR} + \"PDFInformeCuadroGestionSub1.jasper\"]]></subreportExpression>\r\n</subreport>\r\n</jasperReport>\r\nHemos seguido los valores de bloqueinforme1 en el fuente del .java. Se trata de una lista de listas que se van propagando a través de distintos métodos en java pero que todos se imprimen bien y dan valores correctos. El error parece estar en el subreport. Me he centrado en uno de sus campos (ej. Item). Item es parte de bloqueinforme1. Si en el código java intentamos imprimir Item lo hace bien, pero si intentamos imprimir ítem atraves de un jasperreport nos da error.\r\nHe intentado sacar el valor de Item, para probar a lanzar el report con tan solo una lista, de forma que genere un report solo con ella. No importa lo que pongas mas allá de definir el field Item siempre dice que no encuentra el fied Item.\r\nNo sabemos dónde se produce el error exactamente. Quizá el problema es que el report usa como fuente una lista de lista de listas. La lista principal la encuentra pero las sublistas no… O que algún cambio en la configuración produce el error (tuvimos que cambiar el dynamic module de 3.0 a 2.4). Por favor si nos podéis echar una mano, genial, porque no sabemos qué es lo que pasa. Muchas gracias!!",
+      "thread": "03/"
+    },
+    {
+      "author": "oscar geo valverth",
+      "date": "2012-11-13",
+      "body": "Se tiene el presente codigo que permite importar las clases Matcher, y Pattern, estas clases tienen una determinada funcion en el programa que permite validar que el texto ingresado sea una cuenta de correo electronico, segun tus conocimientos podrias indicar cual es la funcionalidad de Matcher y Pattern?\r\n \r\nimport java.util.regex.Matcher;\r\nimport java.util.regex.Pattern;\r\n\r\nPodrias indicar que funcion tiene el punto y el dos que estoy marcando en rojo dentro del patron que se definio en el programa para extraer cuentas de correo electronico?\r\n \r\nPattern limpiar = Pattern\r\n                .compile(\"([_A-Za-z0-9-]+(\\\\       \".\"(<--ESTE)         [_A-Za-z0-9-]+)*@[A-Za-z0-9]+(\\\\.[A-Za-z0-9]+)*(\\\\.[A-Za-z]{     \"2\"(<-- ESTE)     ,}))\");\r\n        Matcher buscar = limpiar.matcher(entrada);\r\nEl punto y el dos q esta entre comillas “.” (<--este) y “2” (<--este)",
+      "thread": "04/"
+    }
+  ],
+  "java-web-start-no-descarga-archivos-jar-firmados": [
+    {
+      "author": "Álvaro Lázaro",
+      "date": "2012-12-07",
+      "body": "Gracias por tu aportación.\r\n\r\nSaludos.",
+      "thread": "01.00/"
+    },
+    {
+      "author": "kostablanca",
+      "date": "2012-12-06",
+      "body": "Encontré la solución\r\n\r\nPor si le sierve a alguien, el problema era que estaba firmando los jar con una versión antigua de jarsigner. Estaba usando la versión que tenía en el servidor donde desplegaba y ahí tenia la versión 1.5.0 de java. He firmado los módulos con el jarsigner del JDK 1.7 y listo.",
+      "thread": "01/"
+    }
+  ],
+  "manejo-cadenas-java-metodo-compareto": [
+    {
+      "author": "Nicolas Codde",
+      "date": "2013-11-13",
+      "body": "Hola Alvaro, muy buen post, hace poco estuve trabajando mas en detalle con el tema de comparación de string agrego el .equals() y el compareToIgnoreCase(), etc. pégate una vuelta por mi post.\r\n\r\n\r\n\r\nSaludos",
+      "thread": "01/"
+    }
+  ],
+  "java-cumple-15-anos": [
+    {
+      "author": "Anónimo",
+      "date": "2016-11-06",
+      "body": "dcv",
+      "thread": "01/"
+    }
+  ],
+  "classformaterrorincompatible-magic-value-168430090": [
+    {
+      "author": "Anónimo",
+      "date": "2017-02-16",
+      "body": "Hola! yo tengo el mismo problema. Lograste solucionarlo?",
+      "thread": "01/"
+    }
+  ],
+  "metodos-replace-replacefirst-y-replaceall-y-expresiones-regulares": [
+    {
+      "author": "Nayren",
+      "date": "2017-05-30",
+      "body": "Hola, entiendo estos ejemplos, pero quería saber cómo puedo quitar todos los caracteres especiales de una cadena menos algunos como: @  _ todo lo necesito para un servicio web en JAVA\r\n\r\nEsperando alguna ayuda de su parte, me despido.",
+      "thread": "01/"
+    }
+  ]
+}

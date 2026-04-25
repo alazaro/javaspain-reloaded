@@ -1,0 +1,37 @@
+---
+import FormattedDate from './FormattedDate.astro';
+
+interface Props {
+  title: string;
+  date: Date;
+  updated?: Date;
+  tags?: string[];
+  author?: string;
+  commentCount?: number;
+  href: string;
+  section?: 'blog' | 'forum';
+  featured?: boolean;
+}
+
+const { title, date, updated, tags = [], author, commentCount = 0, href, section = 'blog', featured = false } = Astro.props;
+---
+
+<article class:list={['post-card', { 'post-card--featured': featured }]}>
+  <a href={href}>
+    <div class="post-card__meta">
+      <FormattedDate date={date} />
+      {author && <span>por {author}</span>}
+      {commentCount > 0 && (
+        <span class="post-card__badge">{commentCount}</span>
+      )}
+    </div>
+    <h2 class="post-card__title">{title}</h2>
+  </a>
+  {tags.length > 0 && (
+    <div class="post-card__tags">
+      {tags.slice(0, 3).map(tag => (
+        <a href={`/tags/${tag}`} class="tag">{tag}</a>
+      ))}
+    </div>
+  )}
+</article>

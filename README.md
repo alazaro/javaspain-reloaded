@@ -1,63 +1,50 @@
-# Astro Starter Kit: Blog
+# Java Spain Reloaded
+
+The [Java-Spain.com](https://java-spain.com) community website, migrated from its original Drupal installation to a modern static site built with [Astro](https://astro.build).
+
+The site originally ran from 2009 to 2015 as a Spanish-language community for Java developers, hosting tutorials, blog posts, and a discussion forum. This project brings all that content back online.
+
+## What's inside
+
+- **53 blog posts** - Java tutorials, news, and opinions in Spanish (with some English translations)
+- **43 forum threads** - Community Q&A on Java topics
+- **Tag-based navigation** - Browse content by topic
+- **Comments** - Powered by [Giscus](https://giscus.app) (GitHub Discussions)
+- **RSS feed** and **sitemap**
+
+## Tech stack
+
+- [Astro](https://astro.build) - Static site generation
+- [MDX](https://mdxjs.com) - Rich content with components
+- [React](https://react.dev) - Interactive components (comments)
+- [Tailwind CSS](https://tailwindcss.com) - Styling
+- [Sass](https://sass-lang.com) - Additional stylesheets
+- [Cloudflare Workers](https://workers.cloudflare.com) - Hosting & deployment
+
+## Local development
 
 ```sh
-npm create astro@latest -- --template blog
+npm install
+npm run dev        # starts dev server at localhost:4321
+npm run build      # builds to ./dist/
+npm run preview    # preview the production build locally
 ```
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+## Deploy
 
-Features:
+The site is deployed to Cloudflare Workers. To deploy manually:
 
-- ✅ Minimal styling (make it your own!)
-- ✅ 100/100 Lighthouse performance
-- ✅ SEO-friendly with canonical URLs and Open Graph data
-- ✅ Sitemap support
-- ✅ RSS Feed support
-- ✅ Markdown & MDX support
-
-## 🚀 Project Structure
-
-Inside of your Astro project, you'll see the following folders and files:
-
-```text
-├── public/
-├── src/
-│   ├── assets/
-│   ├── components/
-│   ├── content/
-│   ├── layouts/
-│   └── pages/
-├── astro.config.mjs
-├── README.md
-├── package.json
-└── tsconfig.json
+```sh
+npm run build
+wrangler deploy
 ```
 
-Astro looks for `.astro` or `.md` files in the `src/pages/` directory. Each page is exposed as a route based on its file name.
+## Content migration
 
-There's nothing special about `src/components/`, but that's where we like to put any Astro/React/Vue/Svelte/Preact components.
+The original content was exported from a Drupal MySQL database and converted to Markdown using the script at `scripts/migrate.js`. The original SQL dump is excluded from this repository as it contains user data.
 
-The `src/content/` directory contains "collections" of related Markdown and MDX documents. Use `getCollection()` to retrieve posts from `src/content/blog/`, and type-check your frontmatter using an optional schema. See [Astro's Content Collections docs](https://docs.astro.build/en/guides/content-collections/) to learn more.
+## License
 
-Any static assets, like images, can be placed in the `public/` directory.
+This work is licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
 
-## 🧞 Commands
-
-All commands are run from the root of the project, from a terminal:
-
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `npm install`             | Installs dependencies                            |
-| `npm run dev`             | Starts local dev server at `localhost:4321`      |
-| `npm run build`           | Build your production site to `./dist/`          |
-| `npm run preview`         | Preview your build locally, before deploying     |
-| `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `npm run astro -- --help` | Get help using the Astro CLI                     |
-
-## 👀 Want to learn more?
-
-Check out [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
-
-## Credit
-
-This theme is based off of the lovely [Bear Blog](https://github.com/HermanMartinus/bearblog/).
+You are free to share and adapt this material for any purpose, including commercial, as long as appropriate credit is given to Java-Spain.com, a link to the license is provided, and you indicate if changes were made.
